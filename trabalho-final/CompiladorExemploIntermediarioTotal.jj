@@ -1,0 +1,358 @@
+/*
+A linguagem fonte suporta os seguintes comandos:
+1. Comando de atribuição onde variáveis recebem expressões contendo valores representados por números romanos de 0 a 39;
+2. Comando de exibição de variável (exibe);
+3. Comando de incremento/decremento (++, --);
+4. Comando condicional IF / IF-ELSE (inclusive dentro de laços);
+5. Comandos iterativos WHILE, DO-WHILE e FOR;
+6. Comando de interrupção de laço BREAK.
+Detalhes:
+i.   os números são sempre escritos em romanos e em letras maiúsculas.
+ii.  as variáveis, que não precisam de ser declaradas, são formadas por letra(s) minúscula(s).
+iii. o caractere de finalização de comando é o ponto-e-vírgula (opcional após '}' de if, while e for).
+iv.  comentários não são aceitos.
+v.   o comando de exibição só aceita uma variável e apresenta o valor em arábicos.
+*/
+
+/* CompiladorExemploIntermediarioTotal.jj - Analisador Léxico, Sintático, Semântico e Gerador Intermediário */
+options {
+  DEBUG_PARSER = false;
+  DEBUG_TOKEN_MANAGER = false;
+}
+
+PARSER_BEGIN(CompiladorExemploIntermediarioTotal)
+import java.io.*;
+import java.util.LinkedList;
+
+public class CompiladorExemploIntermediarioTotal {
+   static Tabela tabela = new Tabela();
+   static LinkedList<Comando> listaComandos;
+
+   static void verificaVariavel(String nome) {
+      if (!tabela.isExiste(nome)) {
+         throw new RuntimeException("Erro semântico: A variável '" + nome + "' não foi inicializada.");
+      }
+   }
+
+   public static void main(String args[]) throws ParseException {
+      try {
+         CompiladorExemploIntermediarioTotal analisador = new CompiladorExemploIntermediarioTotal(System.in);
+         listaComandos = analisador.inicio();
+         System.out.println(listaComandos);
+         GeradorCodigoDestino.geraCodigoAssembler(listaComandos);
+         System.out.println("Compilado....");
+      }
+      catch(TokenMgrError e) {
+         System.err.println("Lexical Error:\n" + e.getMessage());
+      }
+      catch(ParseException e) {
+         System.err.println("Syntactic Error:\n" + e.getMessage());
+      }
+      catch(Exception e) {
+         System.err.println("Semantic error:\n" + e.getMessage());
+         e.printStackTrace();
+      }
+   }
+}
+PARSER_END(CompiladorExemploIntermediarioTotal)
+
+SKIP : { " " | "\t" | "\r" | "\n" }
+
+TOKEN [IGNORE_CASE] : {
+      < EXIBE: "exibe" >
+}
+
+TOKEN : {
+      < ATRIB:       ":=" >                                      |
+      < IGUAL:       "=" >                                       |
+      < RELACIONAL:  "==" | "<" | ">" | "<=" | ">=" | "!=" >     |
+      < INCREMENTO:  "++" | "--" >                               |
+      < IF:          "if" >                                      |
+      < THEN:        "then" >                                    |
+      < ELSE:        "else" >                                    |
+      < WHILE:       "while" >                                   |
+      < DO:          "do" >                                      |
+      < FOR:         "for" >                                     |
+      < BREAK:       "break" >                                   |
+      < AP:          "(" >                                       |
+      < FP:          ")" >                                       |
+      < AC:          "{" >                                       |
+      < FC:          "}" >                                       |
+      < ADICAO:      "+" >                                       |
+      < PT_VIRG:     ";" >                                       |
+      < ZERO:        "O" >                                       |
+      < UM:          "I" >                                       |
+      < DOIS:        "II" >                                      |
+      < TRES:        "III" >                                     |
+      < QUATRO:      "IV" >                                      |
+      < CINCO:       "V" >                                       |
+      < SEIS:        "VI" >                                      |
+      < SETE:        "VII" >                                     |
+      < OITO:        "VIII" >                                    |
+      < NOVE:        "IX" >                                      |
+      < DEZ:         "X" >                                       |
+      < VINTE:       "XX" >                                      |
+      < TRINTA:      "XXX" >                                     |
+      < IDENT:       (["a"-"z"])+ >
+}
+
+LinkedList<Comando> inicio() : {Comando com = null; LinkedList<Comando> listaComandos = new LinkedList<Comando>();}
+{
+   ( com = linhaComando()
+      {
+           listaComandos.add(com);
+      }
+   )* <EOF>
+   {
+      return listaComandos;
+   }
+}
+
+Comando linhaComando() : {Comando com = null;}
+{
+      (
+         com = exibe() <PT_VIRG>
+         |
+         LOOKAHEAD(2)
+         com = atribui() <PT_VIRG>
+         |
+         com = incremento() <PT_VIRG>
+         |
+         com = interrupcao() <PT_VIRG>
+         |
+         com = facaEnquanto() <PT_VIRG>
+         |
+         com = condicional() (<PT_VIRG>)?
+         |
+         com = iterativo() (<PT_VIRG>)?
+         |
+         com = para() (<PT_VIRG>)?
+      )
+      {
+         return com;
+      }
+}
+
+LinkedList<Comando> bloco() : {
+      LinkedList<Comando> lista = new LinkedList<Comando>();
+      Comando com = null;
+}
+{
+      <AC>
+      (
+         com = linhaComando()
+         {
+            lista.add(com);
+         }
+      )+
+      <FC>
+      {
+         return lista;
+      }
+}
+
+Comando exibe() : {Comando com; Token t;}
+{
+      <EXIBE> t = <IDENT>
+      {
+            verificaVariavel(t.image);
+            com = new Comando('E', t.image, "");
+            return com;
+      }
+}
+
+Comando atribui() : {Simbolo simb; Token t; LinkedList<Item> listaExp; Comando com;}
+{
+      t = <IDENT>
+      {
+            if(!tabela.isExiste(t.image)) {
+                  simb = new Simbolo(t.image);
+                  tabela.inclui(simb);
+            }
+      }
+      <ATRIB> listaExp = expressao()
+      {
+            com = new Comando('A', t.image, listaExp);
+            return com;
+      }
+}
+
+Comando incremento() : {Token t, op;}
+{
+      t = <IDENT> op = <INCREMENTO>
+      {
+            verificaVariavel(t.image);
+            return new Comando('P', t.image, op.image);
+      }
+}
+
+Comando interrupcao() : {}
+{
+      <BREAK>
+      {
+            return new Comando('B', "", "");
+      }
+}
+
+LinkedList<Item> condicao() : {
+      LinkedList<Item> lista = new LinkedList<Item>();
+      Item num_a = null, num_b = null;
+      Token t;
+}
+{
+      num_a = termo() t = <RELACIONAL> num_b = termo()
+      {
+            lista.add(num_a);
+            lista.add(num_b);
+            lista.add(new Item('c', t.image));
+            return lista;
+      }
+}
+
+Comando condicional() : {
+      LinkedList<Item> cond = null;
+      LinkedList<Comando> blocoIf = null;
+      LinkedList<Comando> blocoElse = null;
+}
+{
+      <IF> <AP> cond = condicao() <FP> (<THEN>)?
+      blocoIf = bloco()
+      <ELSE>
+      blocoElse = bloco()
+      {
+            Object[] blocos = new Object[] { blocoIf, blocoElse };
+            return new Comando('I', cond, blocos);
+      }
+}
+
+Comando iterativo() : {
+      LinkedList<Item> cond = null;
+      LinkedList<Comando> corpo = null;
+}
+{     // while ( p < q ) do { if (p == X) then { break; }; p++; };
+      <WHILE> <AP> cond = condicao() <FP> (<DO>)?
+      corpo = bloco()
+      {
+            return new Comando('W', cond, corpo);
+      }
+}
+
+Comando facaEnquanto() : {
+      LinkedList<Item> cond = null;
+      LinkedList<Comando> corpo = null;
+}
+{     // do { p++; if (p == X) then { break; }; } while ( p < q );
+      <DO>
+      corpo = bloco()
+      <WHILE> <AP> cond = condicao() <FP>
+      {
+            return new Comando('D', cond, corpo);
+      }
+}
+
+Comando para() : {
+      Comando init = null;
+      LinkedList<Item> cond = null;
+      Comando passo = null;
+      LinkedList<Comando> corpo = null;
+}
+{     // for ( i := I; i < X; i++ ) { if (i == V) then { break; }; a++; };
+      <FOR> <AP>
+            init = atribui() <PT_VIRG>
+            cond = condicao() <PT_VIRG>
+            (
+                  LOOKAHEAD(2)
+                  passo = atribui()
+                  |
+                  passo = incremento()
+            )
+      <FP> (<DO>)?
+      corpo = bloco()
+      {
+            Object[] cabecalho = new Object[] { init, cond, passo };
+            return new Comando('F', cabecalho, corpo);
+      }
+}
+
+Item termo() : {Token t = null; Item item = null; int valorNumero;}
+{
+      t = <IDENT>
+      {
+            verificaVariavel(t.image);
+            item = new Item('v', t.image);
+            return item;
+      }
+   |
+      valorNumero = numero()
+      {
+            item = new Item('n', "" + valorNumero);
+            return item;
+      }
+}
+
+LinkedList<Item> expressao() : {LinkedList<Item> listaExp = new LinkedList<Item>(); Item item = null;}
+{
+      item = fator()
+      {
+            listaExp.add(item);
+      }
+      (
+            <ADICAO> item = fator()
+            {
+                  listaExp.add(item);
+                  listaExp.add(new Item('o', "+"));
+            }
+      )*
+      {
+            return listaExp;
+      }
+}
+
+Item fator() : {Token t; Item item = null; int valorNumero;}
+{
+      t = <IDENT>
+      {
+            verificaVariavel(t.image);
+            item = new Item('v', t.image);
+            return item;
+      }
+   |
+      valorNumero = numero()
+      {
+            item = new Item('n', "" + valorNumero);
+            return item;
+      }
+}
+
+int numero() : {int valorUnidade = 0, valorDezena = 0;}
+{
+      (
+            valorDezena = dezena() ( valorUnidade = unidade() )?
+         |
+            valorUnidade = unidade()
+      )
+      {
+            return valorDezena + valorUnidade;
+      }
+}
+
+int unidade() : {}
+{
+      <ZERO>   {return 0;} |
+      <UM>     {return 1;} |
+      <DOIS>   {return 2;} |
+      <TRES>   {return 3;} |
+      <QUATRO> {return 4;} |
+      <CINCO>  {return 5;} |
+      <SEIS>   {return 6;} |
+      <SETE>   {return 7;} |
+      <OITO>   {return 8;} |
+      <NOVE>   {return 9;}
+}
+
+int dezena() : {}
+{
+      <DEZ>    {return 10;} |
+      <VINTE>  {return 20;} |
+      <TRINTA> {return 30;}
+}

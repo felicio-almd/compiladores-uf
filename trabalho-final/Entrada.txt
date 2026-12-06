@@ -1,0 +1,26 @@
+a := II;
+b := V;
+
+if (b > a) then { b++; } else { b--; };
+if (a == b) then { a++; } else { a--; };
+
+w := I;
+while (w < X) do {
+  if (w == V) then { break; } else { w++; };
+};
+
+d := O;
+do {
+  if (d == III) then { break; } else { d++; };
+} while (d < X);
+
+f := O;
+for (i := I; i <= X; i++) {
+  if (i == VI) then { break; } else { f := f + i; };
+};
+
+exibe a;
+exibe b;
+exibe w;
+exibe d;
+exibe f;

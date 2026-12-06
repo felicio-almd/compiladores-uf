@@ -1,0 +1,19 @@
+# Arquivos gerados pelo JavaCC
+ParseException.java
+SimpleCharStream.java
+JavaCharStream.java
+CharStream.java
+Token.java
+TokenMgrError.java
+*Constants.java
+*TokenManager.java
+CompiladorExemploIntermediarioTotal.java
+
+# Bytecode compilado (javac e Jasmin)
+*.class
+
+# Codigo destino gerado pela execucao do compilador (Jasmin)
+*.j
+
+# Arquivos do sistema
+.DS_Store
