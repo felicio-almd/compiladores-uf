@@ -18,6 +18,16 @@ Gerar um PDF apresentando as entradas e as respectivas saídas do programa_desti
 - **Comandos básicos e verificação semântica:** atribuição (`:=`), `exibe`, incremento/decremento (`++`, `--`), verificação de variável não inicializada e erro para `break` fora de laço.
 - **Operadores relacionais:** `==`, `!=`, `<`, `<=`, `>`, `>=`.
 - **Expressões e valores atuais:** apenas soma (`+`) com variáveis (`[a-z]+`, limite de 49 variáveis `long`) e numerais romanos maiúsculos de `O` (0) a `XXXIX` (39).
+```bash
+- **Rodar Testes:** 
+cd compiladores-uf/trabalho-final
+
+# Compila (javacc + javac) e roda todos os testes:
+bash testes/rodar_testes.sh --compila
+
+# Ou, se já estiver compilado:
+bash testes/rodar_testes.sh
+```
 
 ### O que falta implementar
 - Suporte a números arábicos e novos tipos (`float`, `double`, `String`).
