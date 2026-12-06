@@ -1,0 +1,8 @@
+a := I;
+while (a < V) do {
+  if (z == I) then {
+    break;
+  } else {
+    a++;
+  };
+};

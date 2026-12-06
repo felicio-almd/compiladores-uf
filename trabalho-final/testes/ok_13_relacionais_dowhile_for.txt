@@ -1,0 +1,32 @@
+a := I;
+do { a++; } while (a == II);
+
+b := I;
+do { b++; } while (b != III);
+
+c := V;
+do { c--; } while (c > III);
+
+d := V;
+do { d--; } while (d >= IV);
+
+e := I;
+do { e++; } while (e < III);
+
+f := I;
+do { f++; } while (f <= II);
+
+g := O;
+for (i := V; i >= III; i--) { g++; };
+
+h := O;
+for (j := I; j != IV; j++) { h++; };
+
+exibe a;
+exibe b;
+exibe c;
+exibe d;
+exibe e;
+exibe f;
+exibe g;
+exibe h;

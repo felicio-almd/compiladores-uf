@@ -1,0 +1,6 @@
+a := I;
+if (a == I && a < V) then {
+  a++;
+} else {
+  a--;
+};

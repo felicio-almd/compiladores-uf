@@ -1,0 +1,16 @@
+a := V;
+b := X;
+if (a < b) then {
+  if (b == X) then {
+    a := a + b;
+  } else {
+    a--;
+  };
+} else {
+  a := O;
+};
+exibe a;
+
+for (i := I; i <= III; i++) {
+  exibe i;
+};

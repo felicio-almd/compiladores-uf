@@ -25,3 +25,4 @@ Gerar um PDF apresentando as entradas e as respectivas saídas do programa_desti
 - Operadores booleanos (`&&`, `||`, `!`) e operador ternário (`? :`).
 - `if` sem `else`, `switch-case`, `continue`, blocos vazios `{}` e suporte a comentários na linguagem fonte.
 - Geração do PDF final com as entradas e saídas do `prog_destino.j`.
+- Testes atualizados (adicionar mais testes e adaptar as entradas)

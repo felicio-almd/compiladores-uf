@@ -1,0 +1,2 @@
+a := I;
+if (a < V) then { a++; } else { z--; };

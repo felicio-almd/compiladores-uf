@@ -1,0 +1,22 @@
+s := O;
+for (i := I; i <= X; i := i + II) {
+  s := s + i;
+};
+
+d := O;
+for (j := V; j > O; j--) {
+  d := d + j;
+};
+
+p := O;
+for (k := I; k <= X; k++) {
+  if (k == IV) then {
+    break;
+  } else {
+    p := p + k;
+  };
+};
+
+exibe s;
+exibe d;
+exibe p;

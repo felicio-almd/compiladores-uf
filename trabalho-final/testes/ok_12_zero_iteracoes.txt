@@ -1,0 +1,12 @@
+a := V;
+while (a < V) do {
+  a++;
+};
+
+b := X;
+for (i := X; i < V; i++) {
+  b++;
+};
+
+exibe a;
+exibe b;

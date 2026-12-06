@@ -1,0 +1,12 @@
+a := I;
+soma := O;
+while (a <= X) do {
+  if (a == V) then {
+    break;
+  } else {
+    soma := soma + a;
+  };
+  a++;
+};
+exibe a;
+exibe soma;

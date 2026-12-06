@@ -1,0 +1,25 @@
+a := V;
+b := X;
+c := I;
+
+if (a < X) then {
+    a++;
+} else {
+    a--;
+};
+
+while (c < IV) do {
+    c++;
+};
+
+if (a == VI) then {
+    b--;
+} else {
+    b++;
+};
+
+a := a + I;
+
+exibe a;
+exibe b;
+exibe c;

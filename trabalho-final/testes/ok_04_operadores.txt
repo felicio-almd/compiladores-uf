@@ -1,0 +1,17 @@
+a := V;
+b := V;
+c := O;
+d := O;
+
+while (a == b) do { b++; };
+do { c++; } while (c != III);
+for (i := O; i >= III; i++) { c++; };
+for (i := V; i >= III; i--) { c++; };
+for (i := O; i == O; i++) { d++; };
+for (i := O; i != III; i++) { d++; };
+do { d++; } while (d == I);
+
+exibe b;
+exibe c;
+exibe d;
+exibe i;

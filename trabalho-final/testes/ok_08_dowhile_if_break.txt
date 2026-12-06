@@ -1,0 +1,17 @@
+a := O;
+do {
+  a++;
+  if (a == I) then {
+    break;
+  } else {
+    a++;
+  };
+} while (a < X);
+
+b := X;
+do {
+  b++;
+} while (b < V);
+
+exibe a;
+exibe b;

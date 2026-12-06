@@ -1,0 +1,29 @@
+a := V;
+b := O;
+c := O;
+soma := O;
+
+do {
+    b++;
+} while (b < a);
+
+do {
+    c++;
+} while (c < O);
+
+for (i := I; i <= V; i++) {
+    soma++;
+};
+
+for (i := V; i > O; i--) {
+    soma++;
+};
+
+for (i := X; i < V; i++) {
+    soma++;
+};
+
+exibe b;
+exibe c;
+exibe soma;
+exibe i;

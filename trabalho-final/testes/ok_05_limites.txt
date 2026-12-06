@@ -1,0 +1,12 @@
+a := O;
+b := XXXIX;
+c := XXXIX + XXXIX;
+d := O;
+do { d--; } while (d > O);
+e := I + II + III;
+
+exibe a;
+exibe b;
+exibe c;
+exibe d;
+exibe e;

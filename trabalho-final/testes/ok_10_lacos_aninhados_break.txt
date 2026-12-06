@@ -1,0 +1,13 @@
+total := O;
+for (i := I; i <= III; i++) {
+  j := I;
+  while (j <= X) do {
+    if (j == IV) then {
+      break;
+    } else {
+      total++;
+    };
+    j++;
+  };
+};
+exibe total;
