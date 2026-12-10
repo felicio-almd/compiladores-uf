@@ -1,0 +1,13 @@
+float f := 3.5f;
+f := f + 1.5f;
+f++;
+
+double d := 10.5;
+d := d / 2.0 + 1;
+double misto := f + d;
+
+if (d > 6.0 && f == 6.0f) {
+  exibe f;
+  exibe d;
+  exibe misto;
+}

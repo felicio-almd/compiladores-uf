@@ -1,0 +1,24 @@
+/* Programa completo integrado */
+string titulo := "Resultado:";
+double total := 0.0;
+float fator := 1.5f;
+
+for (int i := 1; i <= 6; i++) {
+  if (i == 4) { continue; }
+  if (i > 5) { break; }
+  double termo := (i % 2 == 0) ? (i * fator) : (i * 2.0);
+  total := total + termo;
+}
+// i=1 -> 2.0, i=2 -> 3.0, i=3 -> 6.0, i=4 -> skip, i=5 -> 10.0 => total = 21.0
+exibe titulo + " " + total;
+
+switch (21) {
+  case 10:
+    exibe "dez";
+    break;
+  case 21:
+    exibe "ok";
+    break;
+  default:
+    exibe "outro";
+}

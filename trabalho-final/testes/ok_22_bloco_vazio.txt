@@ -1,0 +1,5 @@
+a := 1;
+if (a > 5) then {} else {};
+while (a > 5) do {};
+for (i := 0; i < 3; i++) {};
+exibe a;
