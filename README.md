@@ -29,6 +29,17 @@ bash testes/rodar_testes.sh --compila
 bash testes/rodar_testes.sh
 ```
 
+## Como compilar e rodar manual
+```bash
+    javacc CompiladorExemploIntermediarioTotal.jj
+    javac *.java
+    java CompiladorExemploIntermediarioTotal < Entrada-manual.txt
+    java -jar jasmin.jar prog_destino.j
+    java prog_destino
+
+    java CompiladorExemploIntermediarioTotal < Entrada-manual.txt
+```
+
 ### O que falta implementar
 - Suporte a números arábicos e novos tipos (`float`, `double`, `String`).
 - Demais operações matemáticas (`-`, `*`, `/`, parênteses e negativos).
