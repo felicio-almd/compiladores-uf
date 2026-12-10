@@ -1,0 +1,16 @@
+a := 5;
+if (a < 10) then { a++; }
+if (a > 100) { a := 0; }
+
+nota := 75;
+if (nota >= 90) {
+  conceito := "A";
+} else if (nota >= 70) {
+  conceito := "B";
+} else if (nota >= 50) {
+  conceito := "C";
+} else {
+  conceito := "D";
+}
+exibe a;
+exibe conceito;

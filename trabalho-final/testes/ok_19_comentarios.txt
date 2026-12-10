@@ -1,0 +1,7 @@
+// Comentario de linha no inicio
+a := I; // comentario apos comando
+/* Comentario de bloco
+   com multiplas linhas */
+b := /* inline */ 10;
+c := a + b;
+exibe c; // fim sem quebra

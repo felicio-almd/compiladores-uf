@@ -1,0 +1,6 @@
+string nome := "UFES";
+s := "Compiladores " + nome + " " + 2026;
+exibe s;
+if (nome == "UFES" && nome != "USP") {
+  exibe "igual";
+}

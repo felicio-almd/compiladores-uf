@@ -1,0 +1,2215 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R 28 0 R 30 0 R 32 0 R 34 0 R 36 0 R 38 0 R 40 0 R 42 0 R 44 0 R 46 0 R 48 0 R 50 0 R 52 0 R 54 0 R 56 0 R 58 0 R 60 0 R ] /Count 28 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 5758 >>
+stream
+0.080 0.160 0.300 rg
+42.00 730.00 511.00 66.00 re f
+0 0 0 rg
+BT /F2 15.0 Tf 1.000 1.000 1.000 rg 56.00 770.00 Td (UFES - Compiladores \(2026/2\)) Tj ET
+BT /F1 10.5 Tf 0.880 0.920 0.980 rg 56.00 752.00 Td (Trabalho Final: Relatorio de Entradas, Codigo Destino \(prog_destino.j\) e Saidas) Tj ET
+BT /F3 8.0 Tf 0.780 0.850 0.950 rg 56.00 738.00 Td (Pipeline: Fonte -> JavaCC -> Intermediario -> GeradorCodigoDestino -> Jasmin \(.j\) -> JVM \(.class\)) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 706.00 Td (Resumo dos Recursos Implementados) Tj ET
+0.940 0.960 0.990 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 617.80 511.00 84.20 re B
+0 0 0 rg
+BT /F3 8.2 Tf 0.100 0.100 0.100 rg 48.00 688.80 Td (Recursos suportados pelo compilador:) Tj ET
+BT /F3 8.2 Tf 0.100 0.100 0.100 rg 48.00 678.20 Td (- Tipos: inteiros \(arabicos e romanos O..XXXIX\), float, double, String e boolean.) Tj ET
+BT /F3 8.2 Tf 0.100 0.100 0.100 rg 48.00 667.60 Td (- Expressoes: +, -, *, /, %, unarios \(-, +, !\), parenteses, concatenacao de Strings.) Tj ET
+BT /F3 8.2 Tf 0.100 0.100 0.100 rg 48.00 657.00 Td (- Relacionais e Booleanos: ==, !=, <, <=, >, >=, &&, ||, ! e operador ternario \(? :\).) Tj ET
+BT /F3 8.2 Tf 0.100 0.100 0.100 rg 48.00 646.40 Td (- Controle de fluxo: if / if-else / else if, switch-case-default, while, do-while, for, break, ) Tj ET
+BT /F3 8.2 Tf 0.100 0.100 0.100 rg 48.00 635.80 Td (continue.) Tj ET
+BT /F3 8.2 Tf 0.100 0.100 0.100 rg 48.00 625.20 Td (- Sintaxe auxiliar: declaracao tipada opcional, blocos vazios {}, comentarios // e /* ... */.) Tj ET
+0.120 0.220 0.380 rg
+42.00 589.80 511.00 24.00 re f
+0 0 0 rg
+BT /F2 11.0 Tf 1.000 1.000 1.000 rg 50.00 596.80 Td (1. Estruturas de Controle e Numerais Romanos) Tj ET
+BT /F1 8.5 Tf 0.350 0.350 0.350 rg 44.00 575.80 Td (Arquivo de entrada: trabalho-final/Entrada.txt) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 559.80 Td (Entrada \(Codigo-Fonte\)) Tj ET
+0.970 0.980 0.990 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 275.40 511.00 280.40 re B
+0 0 0 rg
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 542.80 Td (a := II;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 532.40 Td (b := V;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 522.00 Td () Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 511.60 Td (if \(b > a\) then { b++; } else { b--; };) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 501.20 Td (if \(a == b\) then { a++; } else { a--; };) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 490.80 Td () Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 480.40 Td (w := I;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 470.00 Td (while \(w < X\) do {) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 459.60 Td (  if \(w == V\) then { break; } else { w++; };) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 449.20 Td (};) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 438.80 Td () Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 428.40 Td (d := O;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 418.00 Td (do {) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 407.60 Td (  if \(d == III\) then { break; } else { d++; };) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 397.20 Td (} while \(d < X\);) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 386.80 Td () Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 376.40 Td (f := O;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 366.00 Td (for \(i := I; i <= X; i++\) {) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 355.60 Td (  if \(i == VI\) then { break; } else { f := f + i; };) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 345.20 Td (};) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 334.80 Td () Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 324.40 Td (exibe a;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 314.00 Td (exibe b;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 303.60 Td (exibe w;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 293.20 Td (exibe d;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 282.80 Td (exibe f;) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 259.40 Td (Saida da Execucao \(java prog_destino\)) Tj ET
+0.930 0.980 0.940 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 190.90 511.00 64.50 re B
+0 0 0 rg
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 241.90 Td (1) Tj ET
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 231.00 Td (6) Tj ET
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 220.10 Td (5) Tj ET
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 209.20 Td (3) Tj ET
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 198.30 Td (15) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 174.90 Td (Codigo Destino Gerado \(prog_destino.j\)) Tj ET
+0.980 0.970 0.950 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 50.50 511.00 120.40 re B
+0 0 0 rg
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 159.10 Td (.source prog_destino.java) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 149.90 Td (.class public prog_destino) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 140.70 Td (.super java/lang/Object) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 131.50 Td (.method public <init>\(\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 122.30 Td (.limit stack 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 113.10 Td (.limit locals 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 103.90 Td (aload_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 94.70 Td (invokespecial java/lang/Object/<init>\(\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 85.50 Td (return) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 76.30 Td (.end method) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 67.10 Td (.method public static main\([Ljava/lang/String;\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 57.90 Td (.limit stack 50) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 42.00 22 Td (UFES - Compiladores 2026/2 - Relatorio Trabalho Final) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 488.00 22 Td (Pagina 1 de 28) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 5891 >>
+stream
+0.980 0.970 0.950 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 48.00 511.00 746.00 re B
+0 0 0 rg
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 782.20 Td (.limit locals 100) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 773.00 Td (ldc2_w 2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 763.80 Td (lstore 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 754.60 Td (ldc2_w 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 745.40 Td (lstore 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 736.20 Td (lload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 727.00 Td (lload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 717.80 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 708.60 Td (ifgt rel_verd_2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 699.40 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 690.20 Td (goto rel_fim_2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 681.00 Td (rel_verd_2:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 671.80 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 662.60 Td (rel_fim_2:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 653.40 Td (ifeq ramificacao_else_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 644.20 Td (lload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 635.00 Td (lconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 625.80 Td (ladd) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 616.60 Td (lstore 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 607.40 Td (goto ramificacao_fim_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 598.20 Td (ramificacao_else_1:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 589.00 Td (lload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 579.80 Td (lconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 570.60 Td (lsub) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 561.40 Td (lstore 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 552.20 Td (ramificacao_fim_1:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 543.00 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 533.80 Td (lload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 524.60 Td (lload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 515.40 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 506.20 Td (ifeq rel_verd_4) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 497.00 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 487.80 Td (goto rel_fim_4) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 478.60 Td (rel_verd_4:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 469.40 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 460.20 Td (rel_fim_4:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 451.00 Td (ifeq ramificacao_else_3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 441.80 Td (lload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 432.60 Td (lconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 423.40 Td (ladd) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 414.20 Td (lstore 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 405.00 Td (goto ramificacao_fim_3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 395.80 Td (ramificacao_else_3:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 386.60 Td (lload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 377.40 Td (lconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 368.20 Td (lsub) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 359.00 Td (lstore 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 349.80 Td (ramificacao_fim_3:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 340.60 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 331.40 Td (ldc2_w 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 322.20 Td (lstore 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 313.00 Td (inicio_while_5:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 303.80 Td (lload 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 294.60 Td (ldc2_w 10) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 285.40 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 276.20 Td (iflt rel_verd_6) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 267.00 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 257.80 Td (goto rel_fim_6) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 248.60 Td (rel_verd_6:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 239.40 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 230.20 Td (rel_fim_6:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 221.00 Td (ifeq fim_while_5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 211.80 Td (lload 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 202.60 Td (ldc2_w 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 193.40 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 184.20 Td (ifeq rel_verd_8) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 175.00 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 165.80 Td (goto rel_fim_8) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 156.60 Td (rel_verd_8:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 147.40 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 138.20 Td (rel_fim_8:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 129.00 Td (ifeq ramificacao_else_7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 119.80 Td (goto fim_while_5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 110.60 Td (goto ramificacao_fim_7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 101.40 Td (ramificacao_else_7:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 92.20 Td (lload 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 83.00 Td (lconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 73.80 Td (ladd) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 64.60 Td (lstore 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 55.40 Td (ramificacao_fim_7:) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 42.00 22 Td (UFES - Compiladores 2026/2 - Relatorio Trabalho Final) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 488.00 22 Td (Pagina 2 de 28) Tj ET
+
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 5934 >>
+stream
+0.980 0.970 0.950 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 48.00 511.00 746.00 re B
+0 0 0 rg
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 782.20 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 773.00 Td (goto inicio_while_5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 763.80 Td (fim_while_5:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 754.60 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 745.40 Td (ldc2_w 0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 736.20 Td (lstore 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 727.00 Td (inicio_dowhile_9:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 717.80 Td (lload 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 708.60 Td (ldc2_w 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 699.40 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 690.20 Td (ifeq rel_verd_11) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 681.00 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 671.80 Td (goto rel_fim_11) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 662.60 Td (rel_verd_11:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 653.40 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 644.20 Td (rel_fim_11:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 635.00 Td (ifeq ramificacao_else_10) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 625.80 Td (goto fim_dowhile_9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 616.60 Td (goto ramificacao_fim_10) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 607.40 Td (ramificacao_else_10:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 598.20 Td (lload 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 589.00 Td (lconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 579.80 Td (ladd) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 570.60 Td (lstore 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 561.40 Td (ramificacao_fim_10:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 552.20 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 543.00 Td (cond_dowhile_9:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 533.80 Td (lload 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 524.60 Td (ldc2_w 10) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 515.40 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 506.20 Td (iflt rel_verd_12) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 497.00 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 487.80 Td (goto rel_fim_12) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 478.60 Td (rel_verd_12:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 469.40 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 460.20 Td (rel_fim_12:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 451.00 Td (ifne inicio_dowhile_9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 441.80 Td (fim_dowhile_9:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 432.60 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 423.40 Td (ldc2_w 0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 414.20 Td (lstore 9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 405.00 Td (ldc2_w 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 395.80 Td (lstore 11) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 386.60 Td (inicio_for_13:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 377.40 Td (lload 11) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 368.20 Td (ldc2_w 10) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 359.00 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 349.80 Td (ifle rel_verd_14) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 340.60 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 331.40 Td (goto rel_fim_14) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 322.20 Td (rel_verd_14:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 313.00 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 303.80 Td (rel_fim_14:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 294.60 Td (ifeq fim_for_13) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 285.40 Td (lload 11) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 276.20 Td (ldc2_w 6) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 267.00 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 257.80 Td (ifeq rel_verd_16) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 248.60 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 239.40 Td (goto rel_fim_16) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 230.20 Td (rel_verd_16:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 221.00 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 211.80 Td (rel_fim_16:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 202.60 Td (ifeq ramificacao_else_15) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 193.40 Td (goto fim_for_13) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 184.20 Td (goto ramificacao_fim_15) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 175.00 Td (ramificacao_else_15:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 165.80 Td (lload 9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 156.60 Td (lload 11) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 147.40 Td (ladd) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 138.20 Td (lstore 9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 129.00 Td (ramificacao_fim_15:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 119.80 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 110.60 Td (passo_for_13:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 101.40 Td (lload 11) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 92.20 Td (lconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 83.00 Td (ladd) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 73.80 Td (lstore 11) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 64.60 Td (goto inicio_for_13) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 55.40 Td (fim_for_13:) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 42.00 22 Td (UFES - Compiladores 2026/2 - Relatorio Trabalho Final) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 488.00 22 Td (Pagina 3 de 28) Tj ET
+
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 1889 >>
+stream
+0.980 0.970 0.950 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 618.40 511.00 175.60 re B
+0 0 0 rg
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 782.20 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 773.00 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 763.80 Td (lload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 754.60 Td (invokevirtual java/io/PrintStream/println\(J\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 745.40 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 736.20 Td (lload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 727.00 Td (invokevirtual java/io/PrintStream/println\(J\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 717.80 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 708.60 Td (lload 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 699.40 Td (invokevirtual java/io/PrintStream/println\(J\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 690.20 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 681.00 Td (lload 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 671.80 Td (invokevirtual java/io/PrintStream/println\(J\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 662.60 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 653.40 Td (lload 9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 644.20 Td (invokevirtual java/io/PrintStream/println\(J\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 635.00 Td (return) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 625.80 Td (.end method) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 42.00 22 Td (UFES - Compiladores 2026/2 - Relatorio Trabalho Final) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 488.00 22 Td (Pagina 4 de 28) Tj ET
+
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 5732 >>
+stream
+0.120 0.220 0.380 rg
+42.00 772.00 511.00 24.00 re f
+0 0 0 rg
+BT /F2 11.0 Tf 1.000 1.000 1.000 rg 50.00 779.00 Td (2. Numeros Arabicos, Subtracao e Multiplicacao \(Fatorial\)) Tj ET
+BT /F1 8.5 Tf 0.350 0.350 0.350 rg 44.00 758.00 Td (Arquivo de entrada: trabalho-final/testes/ok_17_fatorial_laco.txt) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 742.00 Td (Entrada \(Codigo-Fonte\)) Tj ET
+0.970 0.980 0.990 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 592.80 511.00 145.20 re B
+0 0 0 rg
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 725.00 Td (n := 5;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 714.60 Td (f := 1;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 704.20 Td (while \(n > 0\) do {) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 693.80 Td (  f := f * n;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 683.40 Td (  n := n - 1;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 673.00 Td (};) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 662.60 Td (s := 100;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 652.20 Td (for \(i := 1; i <= 3; i++\) {) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 641.80 Td (  t := f - s * i;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 631.40 Td (  if \(t > 0\) then { s := s - 10; } else { s := s + 1; };) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 621.00 Td (};) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 610.60 Td (exibe f;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 600.20 Td (exibe s;) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 576.80 Td (Saida da Execucao \(java prog_destino\)) Tj ET
+0.930 0.980 0.940 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 541.00 511.00 31.80 re B
+0 0 0 rg
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 559.30 Td (120) Tj ET
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 548.40 Td (92) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 525.00 Td (Codigo Destino Gerado \(prog_destino.j\)) Tj ET
+0.980 0.970 0.950 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 51.00 511.00 470.00 re B
+0 0 0 rg
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 509.20 Td (.source prog_destino.java) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 500.00 Td (.class public prog_destino) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 490.80 Td (.super java/lang/Object) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 481.60 Td (.method public <init>\(\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 472.40 Td (.limit stack 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 463.20 Td (.limit locals 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 454.00 Td (aload_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 444.80 Td (invokespecial java/lang/Object/<init>\(\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 435.60 Td (return) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 426.40 Td (.end method) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 417.20 Td (.method public static main\([Ljava/lang/String;\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 408.00 Td (.limit stack 50) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 398.80 Td (.limit locals 100) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 389.60 Td (ldc2_w 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 380.40 Td (lstore 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 371.20 Td (ldc2_w 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 362.00 Td (lstore 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 352.80 Td (inicio_while_1:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 343.60 Td (lload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 334.40 Td (ldc2_w 0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 325.20 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 316.00 Td (ifgt rel_verd_2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 306.80 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 297.60 Td (goto rel_fim_2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 288.40 Td (rel_verd_2:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 279.20 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 270.00 Td (rel_fim_2:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 260.80 Td (ifeq fim_while_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 251.60 Td (lload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 242.40 Td (lload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 233.20 Td (lmul) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 224.00 Td (lstore 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 214.80 Td (lload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 205.60 Td (ldc2_w 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 196.40 Td (lsub) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 187.20 Td (lstore 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 178.00 Td (goto inicio_while_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 168.80 Td (fim_while_1:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 159.60 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 150.40 Td (ldc2_w 100) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 141.20 Td (lstore 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 132.00 Td (ldc2_w 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 122.80 Td (lstore 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 113.60 Td (inicio_for_3:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 104.40 Td (lload 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 95.20 Td (ldc2_w 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 86.00 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 76.80 Td (ifle rel_verd_4) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 67.60 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 58.40 Td (goto rel_fim_4) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 42.00 22 Td (UFES - Compiladores 2026/2 - Relatorio Trabalho Final) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 488.00 22 Td (Pagina 5 de 28) Tj ET
+
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 17 0 R >>
+endobj
+17 0 obj
+<< /Length 3742 >>
+stream
+0.980 0.970 0.950 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 342.40 511.00 451.60 re B
+0 0 0 rg
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 782.20 Td (rel_verd_4:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 773.00 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 763.80 Td (rel_fim_4:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 754.60 Td (ifeq fim_for_3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 745.40 Td (lload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 736.20 Td (lload 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 727.00 Td (lload 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 717.80 Td (lmul) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 708.60 Td (lsub) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 699.40 Td (lstore 9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 690.20 Td (lload 9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 681.00 Td (ldc2_w 0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 671.80 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 662.60 Td (ifgt rel_verd_6) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 653.40 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 644.20 Td (goto rel_fim_6) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 635.00 Td (rel_verd_6:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 625.80 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 616.60 Td (rel_fim_6:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 607.40 Td (ifeq ramificacao_else_5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 598.20 Td (lload 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 589.00 Td (ldc2_w 10) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 579.80 Td (lsub) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 570.60 Td (lstore 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 561.40 Td (goto ramificacao_fim_5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 552.20 Td (ramificacao_else_5:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 543.00 Td (lload 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 533.80 Td (ldc2_w 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 524.60 Td (ladd) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 515.40 Td (lstore 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 506.20 Td (ramificacao_fim_5:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 497.00 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 487.80 Td (passo_for_3:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 478.60 Td (lload 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 469.40 Td (lconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 460.20 Td (ladd) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 451.00 Td (lstore 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 441.80 Td (goto inicio_for_3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 432.60 Td (fim_for_3:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 423.40 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 414.20 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 405.00 Td (lload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 395.80 Td (invokevirtual java/io/PrintStream/println\(J\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 386.60 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 377.40 Td (lload 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 368.20 Td (invokevirtual java/io/PrintStream/println\(J\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 359.00 Td (return) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 349.80 Td (.end method) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 42.00 22 Td (UFES - Compiladores 2026/2 - Relatorio Trabalho Final) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 488.00 22 Td (Pagina 6 de 28) Tj ET
+
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 19 0 R >>
+endobj
+19 0 obj
+<< /Length 5669 >>
+stream
+0.120 0.220 0.380 rg
+42.00 772.00 511.00 24.00 re f
+0 0 0 rg
+BT /F2 11.0 Tf 1.000 1.000 1.000 rg 50.00 779.00 Td (3. Divisao, Modulo, Parenteses e Negativos) Tj ET
+BT /F1 8.5 Tf 0.350 0.350 0.350 rg 44.00 758.00 Td (Arquivo de entrada: trabalho-final/testes/ok_23_divisao_parenteses_negativos.txt) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 742.00 Td (Entrada \(Codigo-Fonte\)) Tj ET
+0.970 0.980 0.990 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 624.00 511.00 114.00 re B
+0 0 0 rg
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 725.00 Td (a := \(10 + 2\) * 3 / 4;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 714.60 Td (b := 17 % 5;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 704.20 Td (c := -a + \(-5\);) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 693.80 Td (d := -\(2 - 10\) * 2;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 683.40 Td (e := 100 / \(2 + 3\) - -4;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 673.00 Td (exibe a;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 662.60 Td (exibe b;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 652.20 Td (exibe c;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 641.80 Td (exibe d;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 631.40 Td (exibe e;) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 608.00 Td (Saida da Execucao \(java prog_destino\)) Tj ET
+0.930 0.980 0.940 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 539.50 511.00 64.50 re B
+0 0 0 rg
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 590.50 Td (9) Tj ET
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 579.60 Td (2) Tj ET
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 568.70 Td (-14) Tj ET
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 557.80 Td (16) Tj ET
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 546.90 Td (24) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 523.50 Td (Codigo Destino Gerado \(prog_destino.j\)) Tj ET
+0.980 0.970 0.950 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 49.50 511.00 470.00 re B
+0 0 0 rg
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 507.70 Td (.source prog_destino.java) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 498.50 Td (.class public prog_destino) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 489.30 Td (.super java/lang/Object) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 480.10 Td (.method public <init>\(\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 470.90 Td (.limit stack 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 461.70 Td (.limit locals 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 452.50 Td (aload_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 443.30 Td (invokespecial java/lang/Object/<init>\(\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 434.10 Td (return) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 424.90 Td (.end method) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 415.70 Td (.method public static main\([Ljava/lang/String;\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 406.50 Td (.limit stack 50) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 397.30 Td (.limit locals 100) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 388.10 Td (ldc2_w 10) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 378.90 Td (ldc2_w 2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 369.70 Td (ladd) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 360.50 Td (ldc2_w 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 351.30 Td (lmul) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 342.10 Td (ldc2_w 4) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 332.90 Td (ldiv) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 323.70 Td (lstore 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 314.50 Td (ldc2_w 17) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 305.30 Td (ldc2_w 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 296.10 Td (lrem) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 286.90 Td (lstore 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 277.70 Td (lload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 268.50 Td (lneg) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 259.30 Td (ldc2_w 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 250.10 Td (lneg) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 240.90 Td (ladd) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 231.70 Td (lstore 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 222.50 Td (ldc2_w 2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 213.30 Td (ldc2_w 10) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 204.10 Td (lsub) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 194.90 Td (lneg) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 185.70 Td (ldc2_w 2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 176.50 Td (lmul) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 167.30 Td (lstore 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 158.10 Td (ldc2_w 100) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 148.90 Td (ldc2_w 2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 139.70 Td (ldc2_w 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 130.50 Td (ladd) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 121.30 Td (ldiv) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 112.10 Td (ldc2_w 4) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 102.90 Td (lneg) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 93.70 Td (lsub) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 84.50 Td (lstore 9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 75.30 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 66.10 Td (lload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 56.90 Td (invokevirtual java/io/PrintStream/println\(J\)V) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 42.00 22 Td (UFES - Compiladores 2026/2 - Relatorio Trabalho Final) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 488.00 22 Td (Pagina 7 de 28) Tj ET
+
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 21 0 R >>
+endobj
+21 0 obj
+<< /Length 1540 >>
+stream
+0.980 0.970 0.950 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 655.20 511.00 138.80 re B
+0 0 0 rg
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 782.20 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 773.00 Td (lload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 763.80 Td (invokevirtual java/io/PrintStream/println\(J\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 754.60 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 745.40 Td (lload 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 736.20 Td (invokevirtual java/io/PrintStream/println\(J\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 727.00 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 717.80 Td (lload 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 708.60 Td (invokevirtual java/io/PrintStream/println\(J\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 699.40 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 690.20 Td (lload 9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 681.00 Td (invokevirtual java/io/PrintStream/println\(J\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 671.80 Td (return) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 662.60 Td (.end method) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 42.00 22 Td (UFES - Compiladores 2026/2 - Relatorio Trabalho Final) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 488.00 22 Td (Pagina 8 de 28) Tj ET
+
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 23 0 R >>
+endobj
+23 0 obj
+<< /Length 5617 >>
+stream
+0.120 0.220 0.380 rg
+42.00 772.00 511.00 24.00 re f
+0 0 0 rg
+BT /F2 11.0 Tf 1.000 1.000 1.000 rg 50.00 779.00 Td (4. Operadores Booleanos \(&&, ||, !\) e Ternario \(? :\)) Tj ET
+BT /F1 8.5 Tf 0.350 0.350 0.350 rg 44.00 758.00 Td (Arquivo de entrada: trabalho-final/testes/ok_20_booleanos_ternario.txt) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 742.00 Td (Entrada \(Codigo-Fonte\)) Tj ET
+0.970 0.980 0.990 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 488.80 511.00 249.20 re B
+0 0 0 rg
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 725.00 Td (a := 5;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 714.60 Td (b := 10;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 704.20 Td (bool ok := true;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 693.80 Td (if \(a == 5 && b > a\) then {) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 683.40 Td (  a++;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 673.00 Td (} else {) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 662.60 Td (  a--;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 652.20 Td (};) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 641.80 Td (if \(a == 99 || !ok\) then {) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 631.40 Td (  b := 0;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 621.00 Td (} else {) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 610.60 Td (  b := b + 1;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 600.20 Td (};) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 589.80 Td (if \(!\(a < 0\) && ok\) {) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 579.40 Td (  exibe a;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 569.00 Td (  exibe b;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 558.60 Td (}) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 548.20 Td (m := \(a > b\) ? a : b;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 537.80 Td (n := \(a == 6\) ? \(b == 11 ? 100 : 50\) : 0;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 527.40 Td (s := \(a < b && ok\) ? "menor" : "maior";) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 517.00 Td (exibe m;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 506.60 Td (exibe n;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 496.20 Td (exibe s;) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 472.80 Td (Saida da Execucao \(java prog_destino\)) Tj ET
+0.930 0.980 0.940 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 404.30 511.00 64.50 re B
+0 0 0 rg
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 455.30 Td (6) Tj ET
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 444.40 Td (11) Tj ET
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 433.50 Td (11) Tj ET
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 422.60 Td (100) Tj ET
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 411.70 Td (menor) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 388.30 Td (Codigo Destino Gerado \(prog_destino.j\)) Tj ET
+0.980 0.970 0.950 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 52.30 511.00 332.00 re B
+0 0 0 rg
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 372.50 Td (.source prog_destino.java) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 363.30 Td (.class public prog_destino) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 354.10 Td (.super java/lang/Object) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 344.90 Td (.method public <init>\(\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 335.70 Td (.limit stack 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 326.50 Td (.limit locals 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 317.30 Td (aload_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 308.10 Td (invokespecial java/lang/Object/<init>\(\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 298.90 Td (return) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 289.70 Td (.end method) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 280.50 Td (.method public static main\([Ljava/lang/String;\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 271.30 Td (.limit stack 50) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 262.10 Td (.limit locals 100) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 252.90 Td (ldc2_w 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 243.70 Td (lstore 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 234.50 Td (ldc2_w 10) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 225.30 Td (lstore 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 216.10 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 206.90 Td (istore 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 197.70 Td (lload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 188.50 Td (ldc2_w 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 179.30 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 170.10 Td (ifeq rel_verd_3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 160.90 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 151.70 Td (goto rel_fim_3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 142.50 Td (rel_verd_3:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 133.30 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 124.10 Td (rel_fim_3:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 114.90 Td (ifeq and_falso_2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 105.70 Td (lload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 96.50 Td (lload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 87.30 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 78.10 Td (ifgt rel_verd_4) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 68.90 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 59.70 Td (goto rel_fim_4) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 42.00 22 Td (UFES - Compiladores 2026/2 - Relatorio Trabalho Final) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 488.00 22 Td (Pagina 9 de 28) Tj ET
+
+endstream
+endobj
+24 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 25 0 R >>
+endobj
+25 0 obj
+<< /Length 6046 >>
+stream
+0.980 0.970 0.950 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 48.00 511.00 746.00 re B
+0 0 0 rg
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 782.20 Td (rel_verd_4:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 773.00 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 763.80 Td (rel_fim_4:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 754.60 Td (ifeq and_falso_2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 745.40 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 736.20 Td (goto and_fim_2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 727.00 Td (and_falso_2:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 717.80 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 708.60 Td (and_fim_2:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 699.40 Td (ifeq ramificacao_else_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 690.20 Td (lload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 681.00 Td (lconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 671.80 Td (ladd) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 662.60 Td (lstore 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 653.40 Td (goto ramificacao_fim_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 644.20 Td (ramificacao_else_1:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 635.00 Td (lload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 625.80 Td (lconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 616.60 Td (lsub) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 607.40 Td (lstore 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 598.20 Td (ramificacao_fim_1:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 589.00 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 579.80 Td (lload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 570.60 Td (ldc2_w 99) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 561.40 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 552.20 Td (ifeq rel_verd_7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 543.00 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 533.80 Td (goto rel_fim_7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 524.60 Td (rel_verd_7:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 515.40 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 506.20 Td (rel_fim_7:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 497.00 Td (ifne or_verd_6) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 487.80 Td (iload 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 478.60 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 469.40 Td (ixor) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 460.20 Td (ifne or_verd_6) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 451.00 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 441.80 Td (goto or_fim_6) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 432.60 Td (or_verd_6:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 423.40 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 414.20 Td (or_fim_6:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 405.00 Td (ifeq ramificacao_else_5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 395.80 Td (ldc2_w 0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 386.60 Td (lstore 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 377.40 Td (goto ramificacao_fim_5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 368.20 Td (ramificacao_else_5:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 359.00 Td (lload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 349.80 Td (ldc2_w 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 340.60 Td (ladd) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 331.40 Td (lstore 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 322.20 Td (ramificacao_fim_5:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 313.00 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 303.80 Td (lload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 294.60 Td (ldc2_w 0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 285.40 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 276.20 Td (iflt rel_verd_10) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 267.00 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 257.80 Td (goto rel_fim_10) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 248.60 Td (rel_verd_10:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 239.40 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 230.20 Td (rel_fim_10:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 221.00 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 211.80 Td (ixor) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 202.60 Td (ifeq and_falso_9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 193.40 Td (iload 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 184.20 Td (ifeq and_falso_9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 175.00 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 165.80 Td (goto and_fim_9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 156.60 Td (and_falso_9:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 147.40 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 138.20 Td (and_fim_9:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 129.00 Td (ifeq ramificacao_fim_8) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 119.80 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 110.60 Td (lload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 101.40 Td (invokevirtual java/io/PrintStream/println\(J\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 92.20 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 83.00 Td (lload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 73.80 Td (invokevirtual java/io/PrintStream/println\(J\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 64.60 Td (ramificacao_fim_8:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 55.40 Td (nop) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 42.00 22 Td (UFES - Compiladores 2026/2 - Relatorio Trabalho Final) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 488.00 22 Td (Pagina 10 de 28) Tj ET
+
+endstream
+endobj
+26 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 27 0 R >>
+endobj
+27 0 obj
+<< /Length 6175 >>
+stream
+0.980 0.970 0.950 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 48.00 511.00 746.00 re B
+0 0 0 rg
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 782.20 Td (lload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 773.00 Td (lload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 763.80 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 754.60 Td (ifgt rel_verd_12) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 745.40 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 736.20 Td (goto rel_fim_12) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 727.00 Td (rel_verd_12:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 717.80 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 708.60 Td (rel_fim_12:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 699.40 Td (ifeq tern_falso_11) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 690.20 Td (lload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 681.00 Td (goto tern_fim_11) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 671.80 Td (tern_falso_11:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 662.60 Td (lload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 653.40 Td (tern_fim_11:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 644.20 Td (lstore 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 635.00 Td (lload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 625.80 Td (ldc2_w 6) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 616.60 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 607.40 Td (ifeq rel_verd_14) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 598.20 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 589.00 Td (goto rel_fim_14) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 579.80 Td (rel_verd_14:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 570.60 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 561.40 Td (rel_fim_14:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 552.20 Td (ifeq tern_falso_13) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 543.00 Td (lload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 533.80 Td (ldc2_w 11) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 524.60 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 515.40 Td (ifeq rel_verd_16) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 506.20 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 497.00 Td (goto rel_fim_16) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 487.80 Td (rel_verd_16:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 478.60 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 469.40 Td (rel_fim_16:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 460.20 Td (ifeq tern_falso_15) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 451.00 Td (ldc2_w 100) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 441.80 Td (goto tern_fim_15) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 432.60 Td (tern_falso_15:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 423.40 Td (ldc2_w 50) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 414.20 Td (tern_fim_15:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 405.00 Td (goto tern_fim_13) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 395.80 Td (tern_falso_13:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 386.60 Td (ldc2_w 0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 377.40 Td (tern_fim_13:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 368.20 Td (lstore 9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 359.00 Td (lload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 349.80 Td (lload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 340.60 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 331.40 Td (iflt rel_verd_19) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 322.20 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 313.00 Td (goto rel_fim_19) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 303.80 Td (rel_verd_19:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 294.60 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 285.40 Td (rel_fim_19:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 276.20 Td (ifeq and_falso_18) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 267.00 Td (iload 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 257.80 Td (ifeq and_falso_18) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 248.60 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 239.40 Td (goto and_fim_18) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 230.20 Td (and_falso_18:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 221.00 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 211.80 Td (and_fim_18:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 202.60 Td (ifeq tern_falso_17) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 193.40 Td (ldc "menor") Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 184.20 Td (goto tern_fim_17) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 175.00 Td (tern_falso_17:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 165.80 Td (ldc "maior") Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 156.60 Td (tern_fim_17:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 147.40 Td (astore 11) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 138.20 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 129.00 Td (lload 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 119.80 Td (invokevirtual java/io/PrintStream/println\(J\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 110.60 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 101.40 Td (lload 9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 92.20 Td (invokevirtual java/io/PrintStream/println\(J\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 83.00 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 73.80 Td (aload 11) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 64.60 Td (invokevirtual java/io/PrintStream/println\(Ljava/lang/String;\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 55.40 Td (return) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 42.00 22 Td (UFES - Compiladores 2026/2 - Relatorio Trabalho Final) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 488.00 22 Td (Pagina 11 de 28) Tj ET
+
+endstream
+endobj
+28 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 29 0 R >>
+endobj
+29 0 obj
+<< /Length 330 >>
+stream
+0.980 0.970 0.950 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 774.80 511.00 19.20 re B
+0 0 0 rg
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 782.20 Td (.end method) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 42.00 22 Td (UFES - Compiladores 2026/2 - Relatorio Trabalho Final) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 488.00 22 Td (Pagina 12 de 28) Tj ET
+
+endstream
+endobj
+30 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 31 0 R >>
+endobj
+31 0 obj
+<< /Length 5764 >>
+stream
+0.120 0.220 0.380 rg
+42.00 772.00 511.00 24.00 re f
+0 0 0 rg
+BT /F2 11.0 Tf 1.000 1.000 1.000 rg 50.00 779.00 Td (5. Condicional if sem else e else if) Tj ET
+BT /F1 8.5 Tf 0.350 0.350 0.350 rg 44.00 758.00 Td (Arquivo de entrada: trabalho-final/testes/ok_21_if_sem_else_e_elseif.txt) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 742.00 Td (Entrada \(Codigo-Fonte\)) Tj ET
+0.970 0.980 0.990 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 561.60 511.00 176.40 re B
+0 0 0 rg
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 725.00 Td (a := 5;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 714.60 Td (if \(a < 10\) then { a++; }) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 704.20 Td (if \(a > 100\) { a := 0; }) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 693.80 Td () Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 683.40 Td (nota := 75;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 673.00 Td (if \(nota >= 90\) {) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 662.60 Td (  conceito := "A";) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 652.20 Td (} else if \(nota >= 70\) {) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 641.80 Td (  conceito := "B";) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 631.40 Td (} else if \(nota >= 50\) {) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 621.00 Td (  conceito := "C";) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 610.60 Td (} else {) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 600.20 Td (  conceito := "D";) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 589.80 Td (}) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 579.40 Td (exibe a;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 569.00 Td (exibe conceito;) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 545.60 Td (Saida da Execucao \(java prog_destino\)) Tj ET
+0.930 0.980 0.940 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 509.80 511.00 31.80 re B
+0 0 0 rg
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 528.10 Td (6) Tj ET
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 517.20 Td (B) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 493.80 Td (Codigo Destino Gerado \(prog_destino.j\)) Tj ET
+0.980 0.970 0.950 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 47.40 511.00 442.40 re B
+0 0 0 rg
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 478.00 Td (.source prog_destino.java) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 468.80 Td (.class public prog_destino) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 459.60 Td (.super java/lang/Object) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 450.40 Td (.method public <init>\(\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 441.20 Td (.limit stack 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 432.00 Td (.limit locals 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 422.80 Td (aload_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 413.60 Td (invokespecial java/lang/Object/<init>\(\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 404.40 Td (return) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 395.20 Td (.end method) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 386.00 Td (.method public static main\([Ljava/lang/String;\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 376.80 Td (.limit stack 50) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 367.60 Td (.limit locals 100) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 358.40 Td (ldc2_w 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 349.20 Td (lstore 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 340.00 Td (lload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 330.80 Td (ldc2_w 10) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 321.60 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 312.40 Td (iflt rel_verd_2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 303.20 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 294.00 Td (goto rel_fim_2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 284.80 Td (rel_verd_2:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 275.60 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 266.40 Td (rel_fim_2:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 257.20 Td (ifeq ramificacao_fim_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 248.00 Td (lload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 238.80 Td (lconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 229.60 Td (ladd) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 220.40 Td (lstore 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 211.20 Td (ramificacao_fim_1:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 202.00 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 192.80 Td (lload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 183.60 Td (ldc2_w 100) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 174.40 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 165.20 Td (ifgt rel_verd_4) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 156.00 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 146.80 Td (goto rel_fim_4) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 137.60 Td (rel_verd_4:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 128.40 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 119.20 Td (rel_fim_4:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 110.00 Td (ifeq ramificacao_fim_3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 100.80 Td (ldc2_w 0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 91.60 Td (lstore 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 82.40 Td (ramificacao_fim_3:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 73.20 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 64.00 Td (ldc2_w 75) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 54.80 Td (lstore 3) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 42.00 22 Td (UFES - Compiladores 2026/2 - Relatorio Trabalho Final) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 488.00 22 Td (Pagina 13 de 28) Tj ET
+
+endstream
+endobj
+32 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 33 0 R >>
+endobj
+33 0 obj
+<< /Length 4563 >>
+stream
+0.980 0.970 0.950 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 250.40 511.00 543.60 re B
+0 0 0 rg
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 782.20 Td (lload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 773.00 Td (ldc2_w 90) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 763.80 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 754.60 Td (ifge rel_verd_6) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 745.40 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 736.20 Td (goto rel_fim_6) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 727.00 Td (rel_verd_6:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 717.80 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 708.60 Td (rel_fim_6:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 699.40 Td (ifeq ramificacao_else_5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 690.20 Td (ldc "A") Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 681.00 Td (astore 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 671.80 Td (goto ramificacao_fim_5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 662.60 Td (ramificacao_else_5:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 653.40 Td (lload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 644.20 Td (ldc2_w 70) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 635.00 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 625.80 Td (ifge rel_verd_8) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 616.60 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 607.40 Td (goto rel_fim_8) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 598.20 Td (rel_verd_8:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 589.00 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 579.80 Td (rel_fim_8:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 570.60 Td (ifeq ramificacao_else_7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 561.40 Td (ldc "B") Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 552.20 Td (astore 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 543.00 Td (goto ramificacao_fim_7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 533.80 Td (ramificacao_else_7:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 524.60 Td (lload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 515.40 Td (ldc2_w 50) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 506.20 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 497.00 Td (ifge rel_verd_10) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 487.80 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 478.60 Td (goto rel_fim_10) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 469.40 Td (rel_verd_10:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 460.20 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 451.00 Td (rel_fim_10:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 441.80 Td (ifeq ramificacao_else_9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 432.60 Td (ldc "C") Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 423.40 Td (astore 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 414.20 Td (goto ramificacao_fim_9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 405.00 Td (ramificacao_else_9:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 395.80 Td (ldc "D") Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 386.60 Td (astore 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 377.40 Td (ramificacao_fim_9:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 368.20 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 359.00 Td (ramificacao_fim_7:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 349.80 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 340.60 Td (ramificacao_fim_5:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 331.40 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 322.20 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 313.00 Td (lload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 303.80 Td (invokevirtual java/io/PrintStream/println\(J\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 294.60 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 285.40 Td (aload 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 276.20 Td (invokevirtual java/io/PrintStream/println\(Ljava/lang/String;\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 267.00 Td (return) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 257.80 Td (.end method) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 42.00 22 Td (UFES - Compiladores 2026/2 - Relatorio Trabalho Final) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 488.00 22 Td (Pagina 14 de 28) Tj ET
+
+endstream
+endobj
+34 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 35 0 R >>
+endobj
+35 0 obj
+<< /Length 5626 >>
+stream
+0.120 0.220 0.380 rg
+42.00 772.00 511.00 24.00 re f
+0 0 0 rg
+BT /F2 11.0 Tf 1.000 1.000 1.000 rg 50.00 779.00 Td (6. Tipos float e double com Promocao Numerica) Tj ET
+BT /F1 8.5 Tf 0.350 0.350 0.350 rg 44.00 758.00 Td (Arquivo de entrada: trabalho-final/testes/ok_24_float_double.txt) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 742.00 Td (Entrada \(Codigo-Fonte\)) Tj ET
+0.970 0.980 0.990 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 592.80 511.00 145.20 re B
+0 0 0 rg
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 725.00 Td (float f := 3.5f;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 714.60 Td (f := f + 1.5f;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 704.20 Td (f++;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 693.80 Td () Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 683.40 Td (double d := 10.5;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 673.00 Td (d := d / 2.0 + 1;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 662.60 Td (double misto := f + d;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 652.20 Td () Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 641.80 Td (if \(d > 6.0 && f == 6.0f\) {) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 631.40 Td (  exibe f;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 621.00 Td (  exibe d;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 610.60 Td (  exibe misto;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 600.20 Td (}) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 576.80 Td (Saida da Execucao \(java prog_destino\)) Tj ET
+0.930 0.980 0.940 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 530.10 511.00 42.70 re B
+0 0 0 rg
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 559.30 Td (6.0) Tj ET
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 548.40 Td (6.25) Tj ET
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 537.50 Td (12.25) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 514.10 Td (Codigo Destino Gerado \(prog_destino.j\)) Tj ET
+0.980 0.970 0.950 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 49.30 511.00 460.80 re B
+0 0 0 rg
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 498.30 Td (.source prog_destino.java) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 489.10 Td (.class public prog_destino) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 479.90 Td (.super java/lang/Object) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 470.70 Td (.method public <init>\(\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 461.50 Td (.limit stack 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 452.30 Td (.limit locals 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 443.10 Td (aload_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 433.90 Td (invokespecial java/lang/Object/<init>\(\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 424.70 Td (return) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 415.50 Td (.end method) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 406.30 Td (.method public static main\([Ljava/lang/String;\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 397.10 Td (.limit stack 50) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 387.90 Td (.limit locals 100) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 378.70 Td (ldc 3.5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 369.50 Td (fstore 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 360.30 Td (fload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 351.10 Td (ldc 1.5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 341.90 Td (fadd) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 332.70 Td (fstore 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 323.50 Td (fload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 314.30 Td (fconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 305.10 Td (fadd) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 295.90 Td (fstore 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 286.70 Td (ldc2_w 10.5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 277.50 Td (dstore 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 268.30 Td (dload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 259.10 Td (ldc2_w 2.0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 249.90 Td (ddiv) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 240.70 Td (ldc2_w 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 231.50 Td (l2d) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 222.30 Td (dadd) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 213.10 Td (dstore 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 203.90 Td (fload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 194.70 Td (f2d) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 185.50 Td (dload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 176.30 Td (dadd) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 167.10 Td (dstore 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 157.90 Td (dload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 148.70 Td (ldc2_w 6.0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 139.50 Td (dcmpg) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 130.30 Td (ifgt rel_verd_3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 121.10 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 111.90 Td (goto rel_fim_3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 102.70 Td (rel_verd_3:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 93.50 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 84.30 Td (rel_fim_3:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 75.10 Td (ifeq and_falso_2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 65.90 Td (fload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 56.70 Td (ldc 6.0) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 42.00 22 Td (UFES - Compiladores 2026/2 - Relatorio Trabalho Final) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 488.00 22 Td (Pagina 15 de 28) Tj ET
+
+endstream
+endobj
+36 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 37 0 R >>
+endobj
+37 0 obj
+<< /Length 2397 >>
+stream
+0.980 0.970 0.950 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 535.60 511.00 258.40 re B
+0 0 0 rg
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 782.20 Td (fcmpg) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 773.00 Td (ifeq rel_verd_4) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 763.80 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 754.60 Td (goto rel_fim_4) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 745.40 Td (rel_verd_4:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 736.20 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 727.00 Td (rel_fim_4:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 717.80 Td (ifeq and_falso_2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 708.60 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 699.40 Td (goto and_fim_2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 690.20 Td (and_falso_2:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 681.00 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 671.80 Td (and_fim_2:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 662.60 Td (ifeq ramificacao_fim_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 653.40 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 644.20 Td (fload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 635.00 Td (invokevirtual java/io/PrintStream/println\(F\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 625.80 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 616.60 Td (dload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 607.40 Td (invokevirtual java/io/PrintStream/println\(D\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 598.20 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 589.00 Td (dload 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 579.80 Td (invokevirtual java/io/PrintStream/println\(D\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 570.60 Td (ramificacao_fim_1:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 561.40 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 552.20 Td (return) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 543.00 Td (.end method) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 42.00 22 Td (UFES - Compiladores 2026/2 - Relatorio Trabalho Final) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 488.00 22 Td (Pagina 16 de 28) Tj ET
+
+endstream
+endobj
+38 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 39 0 R >>
+endobj
+39 0 obj
+<< /Length 6873 >>
+stream
+0.120 0.220 0.380 rg
+42.00 772.00 511.00 24.00 re f
+0 0 0 rg
+BT /F2 11.0 Tf 1.000 1.000 1.000 rg 50.00 779.00 Td (7. Tipo String, Concatenacao e Comparacao) Tj ET
+BT /F1 8.5 Tf 0.350 0.350 0.350 rg 44.00 758.00 Td (Arquivo de entrada: trabalho-final/testes/ok_25_strings.txt) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 742.00 Td (Entrada \(Codigo-Fonte\)) Tj ET
+0.970 0.980 0.990 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 665.60 511.00 72.40 re B
+0 0 0 rg
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 725.00 Td (string nome := "UFES";) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 714.60 Td (s := "Compiladores " + nome + " " + 2026;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 704.20 Td (exibe s;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 693.80 Td (if \(nome == "UFES" && nome != "USP"\) {) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 683.40 Td (  exibe "igual";) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 673.00 Td (}) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 649.60 Td (Saida da Execucao \(java prog_destino\)) Tj ET
+0.930 0.980 0.940 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 613.80 511.00 31.80 re B
+0 0 0 rg
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 632.10 Td (Compiladores UFES 2026) Tj ET
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 621.20 Td (igual) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 597.80 Td (Codigo Destino Gerado \(prog_destino.j\)) Tj ET
+0.980 0.970 0.950 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 50.20 511.00 543.60 re B
+0 0 0 rg
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 582.00 Td (.source prog_destino.java) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 572.80 Td (.class public prog_destino) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 563.60 Td (.super java/lang/Object) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 554.40 Td (.method public <init>\(\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 545.20 Td (.limit stack 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 536.00 Td (.limit locals 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 526.80 Td (aload_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 517.60 Td (invokespecial java/lang/Object/<init>\(\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 508.40 Td (return) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 499.20 Td (.end method) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 490.00 Td (.method public static main\([Ljava/lang/String;\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 480.80 Td (.limit stack 50) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 471.60 Td (.limit locals 100) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 462.40 Td (ldc "UFES") Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 453.20 Td (astore 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 444.00 Td (new java/lang/StringBuilder) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 434.80 Td (dup) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 425.60 Td (invokespecial java/lang/StringBuilder/<init>\(\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 416.40 Td (new java/lang/StringBuilder) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 407.20 Td (dup) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 398.00 Td (invokespecial java/lang/StringBuilder/<init>\(\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 388.80 Td (new java/lang/StringBuilder) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 379.60 Td (dup) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 370.40 Td (invokespecial java/lang/StringBuilder/<init>\(\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 361.20 Td (ldc "Compiladores ") Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 352.00 Td (invokevirtual java/lang/StringBuilder/append\(Ljava/lang/String;\)Ljava/lang/StringBuilder;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 342.80 Td (aload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 333.60 Td (invokevirtual java/lang/StringBuilder/append\(Ljava/lang/String;\)Ljava/lang/StringBuilder;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 324.40 Td (invokevirtual java/lang/StringBuilder/toString\(\)Ljava/lang/String;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 315.20 Td (invokevirtual java/lang/StringBuilder/append\(Ljava/lang/String;\)Ljava/lang/StringBuilder;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 306.00 Td (ldc " ") Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 296.80 Td (invokevirtual java/lang/StringBuilder/append\(Ljava/lang/String;\)Ljava/lang/StringBuilder;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 287.60 Td (invokevirtual java/lang/StringBuilder/toString\(\)Ljava/lang/String;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 278.40 Td (invokevirtual java/lang/StringBuilder/append\(Ljava/lang/String;\)Ljava/lang/StringBuilder;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 269.20 Td (ldc2_w 2026) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 260.00 Td (invokevirtual java/lang/StringBuilder/append\(J\)Ljava/lang/StringBuilder;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 250.80 Td (invokevirtual java/lang/StringBuilder/toString\(\)Ljava/lang/String;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 241.60 Td (astore 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 232.40 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 223.20 Td (aload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 214.00 Td (invokevirtual java/io/PrintStream/println\(Ljava/lang/String;\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 204.80 Td (aload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 195.60 Td (ldc "UFES") Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 186.40 Td (invokevirtual java/lang/String/equals\(Ljava/lang/Object;\)Z) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 177.20 Td (ifeq and_falso_2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 168.00 Td (aload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 158.80 Td (ldc "USP") Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 149.60 Td (invokevirtual java/lang/String/equals\(Ljava/lang/Object;\)Z) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 140.40 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 131.20 Td (ixor) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 122.00 Td (ifeq and_falso_2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 112.80 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 103.60 Td (goto and_fim_2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 94.40 Td (and_falso_2:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 85.20 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 76.00 Td (and_fim_2:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 66.80 Td (ifeq ramificacao_fim_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 57.60 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 42.00 22 Td (UFES - Compiladores 2026/2 - Relatorio Trabalho Final) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 488.00 22 Td (Pagina 17 de 28) Tj ET
+
+endstream
+endobj
+40 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 41 0 R >>
+endobj
+41 0 obj
+<< /Length 732 >>
+stream
+0.980 0.970 0.950 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 728.80 511.00 65.20 re B
+0 0 0 rg
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 782.20 Td (ldc "igual") Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 773.00 Td (invokevirtual java/io/PrintStream/println\(Ljava/lang/String;\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 763.80 Td (ramificacao_fim_1:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 754.60 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 745.40 Td (return) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 736.20 Td (.end method) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 42.00 22 Td (UFES - Compiladores 2026/2 - Relatorio Trabalho Final) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 488.00 22 Td (Pagina 18 de 28) Tj ET
+
+endstream
+endobj
+42 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 43 0 R >>
+endobj
+43 0 obj
+<< /Length 5303 >>
+stream
+0.120 0.220 0.380 rg
+42.00 772.00 511.00 24.00 re f
+0 0 0 rg
+BT /F2 11.0 Tf 1.000 1.000 1.000 rg 50.00 779.00 Td (8. Estrutura switch-case \(break, fallthrough, default e String\)) Tj ET
+BT /F1 8.5 Tf 0.350 0.350 0.350 rg 44.00 758.00 Td (Arquivo de entrada: trabalho-final/testes/ok_26_switch_case.txt) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 742.00 Td (Entrada \(Codigo-Fonte\)) Tj ET
+0.970 0.980 0.990 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 218.40 511.00 519.60 re B
+0 0 0 rg
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 725.00 Td (op := 2;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 714.60 Td (res := 0;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 704.20 Td (switch \(op\) {) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 693.80 Td (  case 1:) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 683.40 Td (    res := 10;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 673.00 Td (    break;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 662.60 Td (  case 2:) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 652.20 Td (    res := 20;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 641.80 Td (    break;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 631.40 Td (  default:) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 621.00 Td (    res := 99;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 610.60 Td (}) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 600.20 Td (exibe res;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 589.80 Td () Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 579.40 Td (// Fallthrough) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 569.00 Td (x := 1;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 558.60 Td (acc := 0;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 548.20 Td (switch \(x\) {) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 537.80 Td (  case 1:) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 527.40 Td (    acc := acc + 1;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 517.00 Td (  case 2:) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 506.60 Td (    acc := acc + 2;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 496.20 Td (    break;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 485.80 Td (  case 3:) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 475.40 Td (    acc := acc + 4;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 465.00 Td (}) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 454.60 Td (exibe acc;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 444.20 Td () Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 433.80 Td (// Switch com String e default) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 423.40 Td (cor := "verde";) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 413.00 Td (switch \(cor\) {) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 402.60 Td (  case "azul":) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 392.20 Td (    exibe "A";) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 381.80 Td (    break;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 371.40 Td (  case "verde":) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 361.00 Td (    exibe "V";) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 350.60 Td (    break;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 340.20 Td (  default:) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 329.80 Td (    exibe "D";) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 319.40 Td (}) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 309.00 Td () Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 298.60 Td (// Default) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 288.20 Td (switch \(99\) {) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 277.80 Td (  case 1:) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 267.40 Td (    exibe "um";) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 257.00 Td (    break;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 246.60 Td (  default:) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 236.20 Td (    exibe "padrao";) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 225.80 Td (}) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 202.40 Td (Saida da Execucao \(java prog_destino\)) Tj ET
+0.930 0.980 0.940 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 144.80 511.00 53.60 re B
+0 0 0 rg
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 184.90 Td (20) Tj ET
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 174.00 Td (3) Tj ET
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 163.10 Td (V) Tj ET
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 152.20 Td (padrao) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 128.80 Td (Codigo Destino Gerado \(prog_destino.j\)) Tj ET
+0.980 0.970 0.950 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 50.40 511.00 74.40 re B
+0 0 0 rg
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 113.00 Td (.source prog_destino.java) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 103.80 Td (.class public prog_destino) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 94.60 Td (.super java/lang/Object) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 85.40 Td (.method public <init>\(\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 76.20 Td (.limit stack 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 67.00 Td (.limit locals 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 57.80 Td (aload_0) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 42.00 22 Td (UFES - Compiladores 2026/2 - Relatorio Trabalho Final) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 488.00 22 Td (Pagina 19 de 28) Tj ET
+
+endstream
+endobj
+44 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 45 0 R >>
+endobj
+45 0 obj
+<< /Length 6014 >>
+stream
+0.980 0.970 0.950 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 48.00 511.00 746.00 re B
+0 0 0 rg
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 782.20 Td (invokespecial java/lang/Object/<init>\(\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 773.00 Td (return) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 763.80 Td (.end method) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 754.60 Td (.method public static main\([Ljava/lang/String;\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 745.40 Td (.limit stack 50) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 736.20 Td (.limit locals 100) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 727.00 Td (ldc2_w 2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 717.80 Td (lstore 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 708.60 Td (ldc2_w 0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 699.40 Td (lstore 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 690.20 Td (lload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 681.00 Td (dup2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 671.80 Td (ldc2_w 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 662.60 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 653.40 Td (ifne check_case_1_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 644.20 Td (pop2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 635.00 Td (goto corpo_case_1_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 625.80 Td (check_case_1_1:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 616.60 Td (dup2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 607.40 Td (ldc2_w 2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 598.20 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 589.00 Td (ifne check_case_1_2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 579.80 Td (pop2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 570.60 Td (goto corpo_case_1_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 561.40 Td (check_case_1_2:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 552.20 Td (pop2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 543.00 Td (goto default_switch_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 533.80 Td (corpo_case_1_0:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 524.60 Td (ldc2_w 10) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 515.40 Td (lstore 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 506.20 Td (goto fim_switch_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 497.00 Td (corpo_case_1_1:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 487.80 Td (ldc2_w 20) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 478.60 Td (lstore 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 469.40 Td (goto fim_switch_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 460.20 Td (default_switch_1:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 451.00 Td (ldc2_w 99) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 441.80 Td (lstore 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 432.60 Td (fim_switch_1:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 423.40 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 414.20 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 405.00 Td (lload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 395.80 Td (invokevirtual java/io/PrintStream/println\(J\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 386.60 Td (ldc2_w 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 377.40 Td (lstore 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 368.20 Td (ldc2_w 0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 359.00 Td (lstore 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 349.80 Td (lload 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 340.60 Td (dup2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 331.40 Td (ldc2_w 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 322.20 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 313.00 Td (ifne check_case_2_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 303.80 Td (pop2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 294.60 Td (goto corpo_case_2_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 285.40 Td (check_case_2_1:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 276.20 Td (dup2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 267.00 Td (ldc2_w 2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 257.80 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 248.60 Td (ifne check_case_2_2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 239.40 Td (pop2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 230.20 Td (goto corpo_case_2_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 221.00 Td (check_case_2_2:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 211.80 Td (dup2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 202.60 Td (ldc2_w 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 193.40 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 184.20 Td (ifne check_case_2_3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 175.00 Td (pop2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 165.80 Td (goto corpo_case_2_2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 156.60 Td (check_case_2_3:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 147.40 Td (pop2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 138.20 Td (goto fim_switch_2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 129.00 Td (corpo_case_2_0:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 119.80 Td (lload 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 110.60 Td (ldc2_w 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 101.40 Td (ladd) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 92.20 Td (lstore 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 83.00 Td (corpo_case_2_1:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 73.80 Td (lload 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 64.60 Td (ldc2_w 2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 55.40 Td (ladd) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 42.00 22 Td (UFES - Compiladores 2026/2 - Relatorio Trabalho Final) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 488.00 22 Td (Pagina 20 de 28) Tj ET
+
+endstream
+endobj
+46 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 47 0 R >>
+endobj
+47 0 obj
+<< /Length 5865 >>
+stream
+0.980 0.970 0.950 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 140.00 511.00 654.00 re B
+0 0 0 rg
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 782.20 Td (lstore 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 773.00 Td (goto fim_switch_2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 763.80 Td (corpo_case_2_2:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 754.60 Td (lload 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 745.40 Td (ldc2_w 4) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 736.20 Td (ladd) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 727.00 Td (lstore 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 717.80 Td (fim_switch_2:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 708.60 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 699.40 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 690.20 Td (lload 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 681.00 Td (invokevirtual java/io/PrintStream/println\(J\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 671.80 Td (ldc "verde") Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 662.60 Td (astore 9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 653.40 Td (aload 9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 644.20 Td (dup) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 635.00 Td (ldc "azul") Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 625.80 Td (invokevirtual java/lang/String/equals\(Ljava/lang/Object;\)Z) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 616.60 Td (ifeq check_case_3_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 607.40 Td (pop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 598.20 Td (goto corpo_case_3_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 589.00 Td (check_case_3_1:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 579.80 Td (dup) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 570.60 Td (ldc "verde") Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 561.40 Td (invokevirtual java/lang/String/equals\(Ljava/lang/Object;\)Z) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 552.20 Td (ifeq check_case_3_2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 543.00 Td (pop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 533.80 Td (goto corpo_case_3_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 524.60 Td (check_case_3_2:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 515.40 Td (pop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 506.20 Td (goto default_switch_3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 497.00 Td (corpo_case_3_0:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 487.80 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 478.60 Td (ldc "A") Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 469.40 Td (invokevirtual java/io/PrintStream/println\(Ljava/lang/String;\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 460.20 Td (goto fim_switch_3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 451.00 Td (corpo_case_3_1:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 441.80 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 432.60 Td (ldc "V") Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 423.40 Td (invokevirtual java/io/PrintStream/println\(Ljava/lang/String;\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 414.20 Td (goto fim_switch_3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 405.00 Td (default_switch_3:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 395.80 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 386.60 Td (ldc "D") Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 377.40 Td (invokevirtual java/io/PrintStream/println\(Ljava/lang/String;\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 368.20 Td (fim_switch_3:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 359.00 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 349.80 Td (ldc2_w 99) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 340.60 Td (dup2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 331.40 Td (ldc2_w 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 322.20 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 313.00 Td (ifne check_case_4_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 303.80 Td (pop2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 294.60 Td (goto corpo_case_4_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 285.40 Td (check_case_4_1:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 276.20 Td (pop2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 267.00 Td (goto default_switch_4) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 257.80 Td (corpo_case_4_0:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 248.60 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 239.40 Td (ldc "um") Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 230.20 Td (invokevirtual java/io/PrintStream/println\(Ljava/lang/String;\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 221.00 Td (goto fim_switch_4) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 211.80 Td (default_switch_4:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 202.60 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 193.40 Td (ldc "padrao") Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 184.20 Td (invokevirtual java/io/PrintStream/println\(Ljava/lang/String;\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 175.00 Td (fim_switch_4:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 165.80 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 156.60 Td (return) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 147.40 Td (.end method) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 42.00 22 Td (UFES - Compiladores 2026/2 - Relatorio Trabalho Final) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 488.00 22 Td (Pagina 21 de 28) Tj ET
+
+endstream
+endobj
+48 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 49 0 R >>
+endobj
+49 0 obj
+<< /Length 5736 >>
+stream
+0.120 0.220 0.380 rg
+42.00 772.00 511.00 24.00 re f
+0 0 0 rg
+BT /F2 11.0 Tf 1.000 1.000 1.000 rg 50.00 779.00 Td (9. Comando continue em for, while e do-while) Tj ET
+BT /F1 8.5 Tf 0.350 0.350 0.350 rg 44.00 758.00 Td (Arquivo de entrada: trabalho-final/testes/ok_27_continue_lacos.txt) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 742.00 Td (Entrada \(Codigo-Fonte\)) Tj ET
+0.970 0.980 0.990 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 447.20 511.00 290.80 re B
+0 0 0 rg
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 725.00 Td (// continue no for \(soma apenas impares de 1 a 10 -> 1+3+5+7+9 = 25\)) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 714.60 Td (somafor := 0;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 704.20 Td (for \(i := 1; i <= 10; i++\) {) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 693.80 Td (  if \(i % 2 == 0\) { continue; }) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 683.40 Td (  somafor := somafor + i;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 673.00 Td (}) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 662.60 Td (exibe somafor;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 652.20 Td () Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 641.80 Td (// continue no while \(pula o 3: 1+2+4+5 = 12\)) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 631.40 Td (w := 0;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 621.00 Td (somaw := 0;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 610.60 Td (while \(w < 5\) {) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 600.20 Td (  w++;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 589.80 Td (  if \(w == 3\) { continue; }) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 579.40 Td (  somaw := somaw + w;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 569.00 Td (}) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 558.60 Td (exibe somaw;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 548.20 Td () Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 537.80 Td (// continue no do-while \(pula o 2: 1+3+4 = 8\)) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 527.40 Td (d := 0;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 517.00 Td (somad := 0;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 506.60 Td (do {) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 496.20 Td (  d++;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 485.80 Td (  if \(d == 2\) { continue; }) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 475.40 Td (  somad := somad + d;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 465.00 Td (} while \(d < 4\);) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 454.60 Td (exibe somad;) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 431.20 Td (Saida da Execucao \(java prog_destino\)) Tj ET
+0.930 0.980 0.940 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 384.50 511.00 42.70 re B
+0 0 0 rg
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 413.70 Td (25) Tj ET
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 402.80 Td (12) Tj ET
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 391.90 Td (8) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 368.50 Td (Codigo Destino Gerado \(prog_destino.j\)) Tj ET
+0.980 0.970 0.950 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 50.90 511.00 313.60 re B
+0 0 0 rg
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 352.70 Td (.source prog_destino.java) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 343.50 Td (.class public prog_destino) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 334.30 Td (.super java/lang/Object) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 325.10 Td (.method public <init>\(\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 315.90 Td (.limit stack 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 306.70 Td (.limit locals 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 297.50 Td (aload_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 288.30 Td (invokespecial java/lang/Object/<init>\(\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 279.10 Td (return) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 269.90 Td (.end method) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 260.70 Td (.method public static main\([Ljava/lang/String;\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 251.50 Td (.limit stack 50) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 242.30 Td (.limit locals 100) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 233.10 Td (ldc2_w 0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 223.90 Td (lstore 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 214.70 Td (ldc2_w 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 205.50 Td (lstore 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 196.30 Td (inicio_for_1:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 187.10 Td (lload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 177.90 Td (ldc2_w 10) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 168.70 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 159.50 Td (ifle rel_verd_2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 150.30 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 141.10 Td (goto rel_fim_2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 131.90 Td (rel_verd_2:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 122.70 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 113.50 Td (rel_fim_2:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 104.30 Td (ifeq fim_for_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 95.10 Td (lload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 85.90 Td (ldc2_w 2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 76.70 Td (lrem) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 67.50 Td (ldc2_w 0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 58.30 Td (lcmp) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 42.00 22 Td (UFES - Compiladores 2026/2 - Relatorio Trabalho Final) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 488.00 22 Td (Pagina 22 de 28) Tj ET
+
+endstream
+endobj
+50 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 51 0 R >>
+endobj
+51 0 obj
+<< /Length 5980 >>
+stream
+0.980 0.970 0.950 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 48.00 511.00 746.00 re B
+0 0 0 rg
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 782.20 Td (ifeq rel_verd_4) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 773.00 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 763.80 Td (goto rel_fim_4) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 754.60 Td (rel_verd_4:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 745.40 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 736.20 Td (rel_fim_4:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 727.00 Td (ifeq ramificacao_fim_3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 717.80 Td (goto passo_for_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 708.60 Td (ramificacao_fim_3:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 699.40 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 690.20 Td (lload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 681.00 Td (lload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 671.80 Td (ladd) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 662.60 Td (lstore 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 653.40 Td (passo_for_1:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 644.20 Td (lload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 635.00 Td (lconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 625.80 Td (ladd) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 616.60 Td (lstore 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 607.40 Td (goto inicio_for_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 598.20 Td (fim_for_1:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 589.00 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 579.80 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 570.60 Td (lload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 561.40 Td (invokevirtual java/io/PrintStream/println\(J\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 552.20 Td (ldc2_w 0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 543.00 Td (lstore 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 533.80 Td (ldc2_w 0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 524.60 Td (lstore 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 515.40 Td (inicio_while_5:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 506.20 Td (lload 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 497.00 Td (ldc2_w 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 487.80 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 478.60 Td (iflt rel_verd_6) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 469.40 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 460.20 Td (goto rel_fim_6) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 451.00 Td (rel_verd_6:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 441.80 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 432.60 Td (rel_fim_6:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 423.40 Td (ifeq fim_while_5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 414.20 Td (lload 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 405.00 Td (lconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 395.80 Td (ladd) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 386.60 Td (lstore 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 377.40 Td (lload 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 368.20 Td (ldc2_w 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 359.00 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 349.80 Td (ifeq rel_verd_8) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 340.60 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 331.40 Td (goto rel_fim_8) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 322.20 Td (rel_verd_8:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 313.00 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 303.80 Td (rel_fim_8:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 294.60 Td (ifeq ramificacao_fim_7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 285.40 Td (goto inicio_while_5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 276.20 Td (ramificacao_fim_7:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 267.00 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 257.80 Td (lload 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 248.60 Td (lload 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 239.40 Td (ladd) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 230.20 Td (lstore 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 221.00 Td (goto inicio_while_5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 211.80 Td (fim_while_5:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 202.60 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 193.40 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 184.20 Td (lload 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 175.00 Td (invokevirtual java/io/PrintStream/println\(J\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 165.80 Td (ldc2_w 0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 156.60 Td (lstore 9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 147.40 Td (ldc2_w 0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 138.20 Td (lstore 11) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 129.00 Td (inicio_dowhile_9:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 119.80 Td (lload 9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 110.60 Td (lconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 101.40 Td (ladd) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 92.20 Td (lstore 9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 83.00 Td (lload 9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 73.80 Td (ldc2_w 2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 64.60 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 55.40 Td (ifeq rel_verd_11) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 42.00 22 Td (UFES - Compiladores 2026/2 - Relatorio Trabalho Final) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 488.00 22 Td (Pagina 23 de 28) Tj ET
+
+endstream
+endobj
+52 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 53 0 R >>
+endobj
+53 0 obj
+<< /Length 2532 >>
+stream
+0.980 0.970 0.950 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 498.80 511.00 295.20 re B
+0 0 0 rg
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 782.20 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 773.00 Td (goto rel_fim_11) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 763.80 Td (rel_verd_11:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 754.60 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 745.40 Td (rel_fim_11:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 736.20 Td (ifeq ramificacao_fim_10) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 727.00 Td (goto cond_dowhile_9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 717.80 Td (ramificacao_fim_10:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 708.60 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 699.40 Td (lload 11) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 690.20 Td (lload 9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 681.00 Td (ladd) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 671.80 Td (lstore 11) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 662.60 Td (cond_dowhile_9:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 653.40 Td (lload 9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 644.20 Td (ldc2_w 4) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 635.00 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 625.80 Td (iflt rel_verd_12) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 616.60 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 607.40 Td (goto rel_fim_12) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 598.20 Td (rel_verd_12:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 589.00 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 579.80 Td (rel_fim_12:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 570.60 Td (ifne inicio_dowhile_9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 561.40 Td (fim_dowhile_9:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 552.20 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 543.00 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 533.80 Td (lload 11) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 524.60 Td (invokevirtual java/io/PrintStream/println\(J\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 515.40 Td (return) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 506.20 Td (.end method) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 42.00 22 Td (UFES - Compiladores 2026/2 - Relatorio Trabalho Final) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 488.00 22 Td (Pagina 24 de 28) Tj ET
+
+endstream
+endobj
+54 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 55 0 R >>
+endobj
+55 0 obj
+<< /Length 3671 >>
+stream
+0.120 0.220 0.380 rg
+42.00 772.00 511.00 24.00 re f
+0 0 0 rg
+BT /F2 11.0 Tf 1.000 1.000 1.000 rg 50.00 779.00 Td (10. Comentarios \(// e /* ... */\)) Tj ET
+BT /F1 8.5 Tf 0.350 0.350 0.350 rg 44.00 758.00 Td (Arquivo de entrada: trabalho-final/testes/ok_19_comentarios.txt) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 742.00 Td (Entrada \(Codigo-Fonte\)) Tj ET
+0.970 0.980 0.990 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 655.20 511.00 82.80 re B
+0 0 0 rg
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 725.00 Td (// Comentario de linha no inicio) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 714.60 Td (a := I; // comentario apos comando) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 704.20 Td (/* Comentario de bloco) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 693.80 Td (   com multiplas linhas */) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 683.40 Td (b := /* inline */ 10;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 673.00 Td (c := a + b;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 662.60 Td (exibe c; // fim sem quebra) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 639.20 Td (Saida da Execucao \(java prog_destino\)) Tj ET
+0.930 0.980 0.940 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 614.30 511.00 20.90 re B
+0 0 0 rg
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 621.70 Td (11) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 598.30 Td (Codigo Destino Gerado \(prog_destino.j\)) Tj ET
+0.980 0.970 0.950 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 345.10 511.00 249.20 re B
+0 0 0 rg
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 582.50 Td (.source prog_destino.java) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 573.30 Td (.class public prog_destino) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 564.10 Td (.super java/lang/Object) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 554.90 Td (.method public <init>\(\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 545.70 Td (.limit stack 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 536.50 Td (.limit locals 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 527.30 Td (aload_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 518.10 Td (invokespecial java/lang/Object/<init>\(\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 508.90 Td (return) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 499.70 Td (.end method) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 490.50 Td (.method public static main\([Ljava/lang/String;\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 481.30 Td (.limit stack 50) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 472.10 Td (.limit locals 100) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 462.90 Td (ldc2_w 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 453.70 Td (lstore 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 444.50 Td (ldc2_w 10) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 435.30 Td (lstore 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 426.10 Td (lload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 416.90 Td (lload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 407.70 Td (ladd) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 398.50 Td (lstore 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 389.30 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 380.10 Td (lload 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 370.90 Td (invokevirtual java/io/PrintStream/println\(J\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 361.70 Td (return) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 352.50 Td (.end method) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 42.00 22 Td (UFES - Compiladores 2026/2 - Relatorio Trabalho Final) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 488.00 22 Td (Pagina 25 de 28) Tj ET
+
+endstream
+endobj
+56 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 57 0 R >>
+endobj
+57 0 obj
+<< /Length 5872 >>
+stream
+0.120 0.220 0.380 rg
+42.00 772.00 511.00 24.00 re f
+0 0 0 rg
+BT /F2 11.0 Tf 1.000 1.000 1.000 rg 50.00 779.00 Td (11. Programa Completo Integrado) Tj ET
+BT /F1 8.5 Tf 0.350 0.350 0.350 rg 44.00 758.00 Td (Arquivo de entrada: trabalho-final/testes/ok_28_completo_integrado.txt) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 742.00 Td (Entrada \(Codigo-Fonte\)) Tj ET
+0.970 0.980 0.990 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 478.40 511.00 259.60 re B
+0 0 0 rg
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 725.00 Td (/* Programa completo integrado */) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 714.60 Td (string titulo := "Resultado:";) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 704.20 Td (double total := 0.0;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 693.80 Td (float fator := 1.5f;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 683.40 Td () Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 673.00 Td (for \(int i := 1; i <= 6; i++\) {) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 662.60 Td (  if \(i == 4\) { continue; }) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 652.20 Td (  if \(i > 5\) { break; }) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 641.80 Td (  double termo := \(i % 2 == 0\) ? \(i * fator\) : \(i * 2.0\);) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 631.40 Td (  total := total + termo;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 621.00 Td (}) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 610.60 Td (// i=1 -> 2.0, i=2 -> 3.0, i=3 -> 6.0, i=4 -> skip, i=5 -> 10.0 => total = 21.0) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 600.20 Td (exibe titulo + " " + total;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 589.80 Td () Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 579.40 Td (switch \(21\) {) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 569.00 Td (  case 10:) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 558.60 Td (    exibe "dez";) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 548.20 Td (    break;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 537.80 Td (  case 21:) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 527.40 Td (    exibe "ok";) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 517.00 Td (    break;) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 506.60 Td (  default:) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 496.20 Td (    exibe "outro";) Tj ET
+BT /F3 8.0 Tf 0.100 0.100 0.100 rg 48.00 485.80 Td (}) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 462.40 Td (Saida da Execucao \(java prog_destino\)) Tj ET
+0.930 0.980 0.940 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 426.60 511.00 31.80 re B
+0 0 0 rg
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 444.90 Td (Resultado: 21.0) Tj ET
+BT /F3 8.5 Tf 0.100 0.100 0.100 rg 48.00 434.00 Td (ok) Tj ET
+BT /F2 9.5 Tf 0.120 0.220 0.380 rg 42.00 410.60 Td (Codigo Destino Gerado \(prog_destino.j\)) Tj ET
+0.980 0.970 0.950 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 47.00 511.00 359.60 re B
+0 0 0 rg
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 394.80 Td (.source prog_destino.java) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 385.60 Td (.class public prog_destino) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 376.40 Td (.super java/lang/Object) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 367.20 Td (.method public <init>\(\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 358.00 Td (.limit stack 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 348.80 Td (.limit locals 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 339.60 Td (aload_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 330.40 Td (invokespecial java/lang/Object/<init>\(\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 321.20 Td (return) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 312.00 Td (.end method) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 302.80 Td (.method public static main\([Ljava/lang/String;\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 293.60 Td (.limit stack 50) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 284.40 Td (.limit locals 100) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 275.20 Td (ldc "Resultado:") Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 266.00 Td (astore 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 256.80 Td (ldc2_w 0.0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 247.60 Td (dstore 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 238.40 Td (ldc 1.5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 229.20 Td (fstore 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 220.00 Td (ldc2_w 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 210.80 Td (lstore 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 201.60 Td (inicio_for_1:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 192.40 Td (lload 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 183.20 Td (ldc2_w 6) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 174.00 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 164.80 Td (ifle rel_verd_2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 155.60 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 146.40 Td (goto rel_fim_2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 137.20 Td (rel_verd_2:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 128.00 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 118.80 Td (rel_fim_2:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 109.60 Td (ifeq fim_for_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 100.40 Td (lload 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 91.20 Td (ldc2_w 4) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 82.00 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 72.80 Td (ifeq rel_verd_4) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 63.60 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 54.40 Td (goto rel_fim_4) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 42.00 22 Td (UFES - Compiladores 2026/2 - Relatorio Trabalho Final) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 488.00 22 Td (Pagina 26 de 28) Tj ET
+
+endstream
+endobj
+58 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 59 0 R >>
+endobj
+59 0 obj
+<< /Length 6415 >>
+stream
+0.980 0.970 0.950 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 48.00 511.00 746.00 re B
+0 0 0 rg
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 782.20 Td (rel_verd_4:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 773.00 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 763.80 Td (rel_fim_4:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 754.60 Td (ifeq ramificacao_fim_3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 745.40 Td (goto passo_for_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 736.20 Td (ramificacao_fim_3:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 727.00 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 717.80 Td (lload 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 708.60 Td (ldc2_w 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 699.40 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 690.20 Td (ifgt rel_verd_6) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 681.00 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 671.80 Td (goto rel_fim_6) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 662.60 Td (rel_verd_6:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 653.40 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 644.20 Td (rel_fim_6:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 635.00 Td (ifeq ramificacao_fim_5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 625.80 Td (goto fim_for_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 616.60 Td (ramificacao_fim_5:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 607.40 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 598.20 Td (lload 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 589.00 Td (ldc2_w 2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 579.80 Td (lrem) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 570.60 Td (ldc2_w 0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 561.40 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 552.20 Td (ifeq rel_verd_8) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 543.00 Td (iconst_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 533.80 Td (goto rel_fim_8) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 524.60 Td (rel_verd_8:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 515.40 Td (iconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 506.20 Td (rel_fim_8:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 497.00 Td (ifeq tern_falso_7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 487.80 Td (lload 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 478.60 Td (l2f) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 469.40 Td (fload 5) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 460.20 Td (fmul) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 451.00 Td (f2d) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 441.80 Td (goto tern_fim_7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 432.60 Td (tern_falso_7:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 423.40 Td (lload 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 414.20 Td (l2d) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 405.00 Td (ldc2_w 2.0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 395.80 Td (dmul) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 386.60 Td (tern_fim_7:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 377.40 Td (dstore 9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 368.20 Td (dload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 359.00 Td (dload 9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 349.80 Td (dadd) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 340.60 Td (dstore 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 331.40 Td (passo_for_1:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 322.20 Td (lload 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 313.00 Td (lconst_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 303.80 Td (ladd) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 294.60 Td (lstore 7) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 285.40 Td (goto inicio_for_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 276.20 Td (fim_for_1:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 267.00 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 257.80 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 248.60 Td (new java/lang/StringBuilder) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 239.40 Td (dup) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 230.20 Td (invokespecial java/lang/StringBuilder/<init>\(\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 221.00 Td (new java/lang/StringBuilder) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 211.80 Td (dup) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 202.60 Td (invokespecial java/lang/StringBuilder/<init>\(\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 193.40 Td (aload 1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 184.20 Td (invokevirtual java/lang/StringBuilder/append\(Ljava/lang/String;\)Ljava/lang/StringBuilder;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 175.00 Td (ldc " ") Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 165.80 Td (invokevirtual java/lang/StringBuilder/append\(Ljava/lang/String;\)Ljava/lang/StringBuilder;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 156.60 Td (invokevirtual java/lang/StringBuilder/toString\(\)Ljava/lang/String;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 147.40 Td (invokevirtual java/lang/StringBuilder/append\(Ljava/lang/String;\)Ljava/lang/StringBuilder;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 138.20 Td (dload 3) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 129.00 Td (invokevirtual java/lang/StringBuilder/append\(D\)Ljava/lang/StringBuilder;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 119.80 Td (invokevirtual java/lang/StringBuilder/toString\(\)Ljava/lang/String;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 110.60 Td (invokevirtual java/io/PrintStream/println\(Ljava/lang/String;\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 101.40 Td (ldc2_w 21) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 92.20 Td (dup2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 83.00 Td (ldc2_w 10) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 73.80 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 64.60 Td (ifne check_case_9_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 55.40 Td (pop2) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 42.00 22 Td (UFES - Compiladores 2026/2 - Relatorio Trabalho Final) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 488.00 22 Td (Pagina 27 de 28) Tj ET
+
+endstream
+endobj
+60 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 61 0 R >>
+endobj
+61 0 obj
+<< /Length 2623 >>
+stream
+0.980 0.970 0.950 rg
+0.820 0.850 0.890 RG 0.5 w
+42.00 517.20 511.00 276.80 re B
+0 0 0 rg
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 782.20 Td (goto corpo_case_9_0) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 773.00 Td (check_case_9_1:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 763.80 Td (dup2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 754.60 Td (ldc2_w 21) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 745.40 Td (lcmp) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 736.20 Td (ifne check_case_9_2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 727.00 Td (pop2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 717.80 Td (goto corpo_case_9_1) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 708.60 Td (check_case_9_2:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 699.40 Td (pop2) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 690.20 Td (goto default_switch_9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 681.00 Td (corpo_case_9_0:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 671.80 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 662.60 Td (ldc "dez") Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 653.40 Td (invokevirtual java/io/PrintStream/println\(Ljava/lang/String;\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 644.20 Td (goto fim_switch_9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 635.00 Td (corpo_case_9_1:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 625.80 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 616.60 Td (ldc "ok") Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 607.40 Td (invokevirtual java/io/PrintStream/println\(Ljava/lang/String;\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 598.20 Td (goto fim_switch_9) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 589.00 Td (default_switch_9:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 579.80 Td (getstatic java/lang/System/out Ljava/io/PrintStream;) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 570.60 Td (ldc "outro") Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 561.40 Td (invokevirtual java/io/PrintStream/println\(Ljava/lang/String;\)V) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 552.20 Td (fim_switch_9:) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 543.00 Td (nop) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 533.80 Td (return) Tj ET
+BT /F3 6.8 Tf 0.100 0.100 0.100 rg 48.00 524.60 Td (.end method) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 42.00 22 Td (UFES - Compiladores 2026/2 - Relatorio Trabalho Final) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.45 rg 488.00 22 Td (Pagina 28 de 28) Tj ET
+
+endstream
+endobj
+xref
+0 62
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000312 00000 n 
+0000000409 00000 n 
+0000000511 00000 n 
+0000000606 00000 n 
+0000000752 00000 n 
+0000006562 00000 n 
+0000006708 00000 n 
+0000012651 00000 n 
+0000012799 00000 n 
+0000018786 00000 n 
+0000018934 00000 n 
+0000020876 00000 n 
+0000021024 00000 n 
+0000026809 00000 n 
+0000026957 00000 n 
+0000030752 00000 n 
+0000030900 00000 n 
+0000036622 00000 n 
+0000036770 00000 n 
+0000038363 00000 n 
+0000038511 00000 n 
+0000044181 00000 n 
+0000044329 00000 n 
+0000050428 00000 n 
+0000050576 00000 n 
+0000056804 00000 n 
+0000056952 00000 n 
+0000057334 00000 n 
+0000057482 00000 n 
+0000063299 00000 n 
+0000063447 00000 n 
+0000068063 00000 n 
+0000068211 00000 n 
+0000073890 00000 n 
+0000074038 00000 n 
+0000076488 00000 n 
+0000076636 00000 n 
+0000083562 00000 n 
+0000083710 00000 n 
+0000084494 00000 n 
+0000084642 00000 n 
+0000089998 00000 n 
+0000090146 00000 n 
+0000096213 00000 n 
+0000096361 00000 n 
+0000102279 00000 n 
+0000102427 00000 n 
+0000108216 00000 n 
+0000108364 00000 n 
+0000114397 00000 n 
+0000114545 00000 n 
+0000117130 00000 n 
+0000117278 00000 n 
+0000121002 00000 n 
+0000121150 00000 n 
+0000127075 00000 n 
+0000127223 00000 n 
+0000133691 00000 n 
+0000133839 00000 n 
+trailer
+<< /Size 62 /Root 1 0 R >>
+startxref
+136515
+%%EOF

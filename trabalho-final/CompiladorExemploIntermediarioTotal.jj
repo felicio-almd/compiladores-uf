@@ -1,17 +1,20 @@
 /*
 A linguagem fonte suporta os seguintes comandos:
-1. Comando de atribuição onde variáveis recebem expressões (+, -, *) contendo valores representados por números romanos de 0 a 39;
-2. Comando de exibição de variável (exibe);
+1. Comando de atribuição (:=) e declaração tipada opcional (int, long, float, double, string, bool)
+   com expressões completas: +, -, *, /, %, unários (-, +, !), parênteses, relacionais, booleanos (&&, ||, !)
+   e operador ternário (? :);
+2. Comando de exibição de expressão ou variável (exibe);
 3. Comando de incremento/decremento (++, --);
-4. Comando condicional IF / IF-ELSE (inclusive dentro de laços);
-5. Comandos iterativos WHILE, DO-WHILE e FOR;
-6. Comando de interrupção de laço BREAK.
+4. Comando condicional IF / IF-ELSE / ELSE IF (else opcional, inclusive dentro de laços);
+5. Comando de seleção múltipla SWITCH-CASE com DEFAULT e BREAK;
+6. Comandos iterativos WHILE, DO-WHILE e FOR;
+7. Comandos de controle de laço BREAK e CONTINUE;
+8. Comentários de linha (//) e de bloco (/* ... *\/) e blocos vazios ({}).
 Detalhes:
-i.   os números podem ser arábicos (ex.: 25) ou romanos maiúsculos de 0 a 39 (ex.: XXV).
+i.   os números podem ser arábicos inteiros, float (ex.: 3.5f), double (ex.: 3.14),
+     booleanos (true/false), strings ("texto") ou romanos maiúsculos de 0 a 39 (ex.: XXV).
 ii.  as variáveis, que não precisam de ser declaradas, são formadas por letra(s) minúscula(s).
-iii. o caractere de finalização de comando é o ponto-e-vírgula (opcional após '}' de if, while e for).
-iv.  comentários não são aceitos.
-v.   o comando de exibição só aceita uma variável e apresenta o valor em arábicos.
+iii. o caractere de finalização de comando é o ponto-e-vírgula (opcional após '}' de if, while, for e switch).
 */
 
 /* CompiladorExemploIntermediarioTotal.jj - Analisador Léxico, Sintático, Semântico e Gerador Intermediário */
@@ -32,6 +35,33 @@ public class CompiladorExemploIntermediarioTotal {
       if (!tabela.isExiste(nome)) {
          throw new RuntimeException("Erro semântico: A variável '" + nome + "' não foi inicializada.");
       }
+   }
+
+   static void verificaCompatibilidadeTipo(String nome, char tipoDestino, char tipoOrigem) {
+      if (tipoDestino == tipoOrigem) return;
+      if (Expressao.isNumerico(tipoDestino) && Expressao.isNumerico(tipoOrigem)) return;
+      throw new RuntimeException("Erro semântico: Tipo incompatível na atribuição de '" + nome +
+            "' (esperado " + Expressao.nomeTipo(tipoDestino) + ", recebido " + Expressao.nomeTipo(tipoOrigem) + ").");
+   }
+
+   static String unescapeString(String raw) {
+      String inner = raw.substring(1, raw.length() - 1);
+      StringBuilder sb = new StringBuilder();
+      for (int i = 0; i < inner.length(); i++) {
+         char c = inner.charAt(i);
+         if (c == '\\' && i + 1 < inner.length()) {
+            char n = inner.charAt(++i);
+            if (n == 'n') sb.append('\n');
+            else if (n == 't') sb.append('\t');
+            else if (n == 'r') sb.append('\r');
+            else if (n == '"') sb.append('"');
+            else if (n == '\\') sb.append('\\');
+            else sb.append(n);
+         } else {
+            sb.append(c);
+         }
+      }
+      return sb.toString();
    }
 
    public static void main(String args[]) throws ParseException {
@@ -56,47 +86,83 @@ public class CompiladorExemploIntermediarioTotal {
 }
 PARSER_END(CompiladorExemploIntermediarioTotal)
 
-SKIP : { " " | "\t" | "\r" | "\n" }
+SKIP : {
+      " " | "\t" | "\r" | "\n"
+    | < "//" (~["\n", "\r"])* ("\n" | "\r" | "\r\n")? >
+}
+
+MORE : {
+      "/*" : IN_MULTI_LINE_COMMENT
+}
+
+<IN_MULTI_LINE_COMMENT> SKIP : {
+      "*/" : DEFAULT
+}
+
+<IN_MULTI_LINE_COMMENT> MORE : {
+      < ~[] >
+}
 
 TOKEN [IGNORE_CASE] : {
       < EXIBE: "exibe" >
 }
 
 TOKEN : {
-      < ATRIB:       ":=" >                                      |
-      < IGUAL:       "=" >                                       |
-      < RELACIONAL:  "==" | "<" | ">" | "<=" | ">=" | "!=" >     |
-      < INCREMENTO:  "++" | "--" >                               |
-      < IF:          "if" >                                      |
-      < THEN:        "then" >                                    |
-      < ELSE:        "else" >                                    |
-      < WHILE:       "while" >                                   |
-      < DO:          "do" >                                      |
-      < FOR:         "for" >                                     |
-      < BREAK:       "break" >                                   |
-      < AP:          "(" >                                       |
-      < FP:          ")" >                                       |
-      < AC:          "{" >                                       |
-      < FC:          "}" >                                       |
-      < ADICAO:      "+" >                                       |
-      < SUBTRACAO:   "-" >                                       |
-      < MULTIPLICA:  "*" >                                       |
-      < PT_VIRG:     ";" >                                       |
-      < ZERO:        "O" >                                       |
-      < UM:          "I" >                                       |
-      < DOIS:        "II" >                                      |
-      < TRES:        "III" >                                     |
-      < QUATRO:      "IV" >                                      |
-      < CINCO:       "V" >                                       |
-      < SEIS:        "VI" >                                      |
-      < SETE:        "VII" >                                     |
-      < OITO:        "VIII" >                                    |
-      < NOVE:        "IX" >                                      |
-      < DEZ:         "X" >                                       |
-      < VINTE:       "XX" >                                      |
-      < TRINTA:      "XXX" >                                     |
-      < INTEIRO:     (["0"-"9"])+ >                              |
-      < IDENT:       (["a"-"z"])+ >
+      < ATRIB:        ":=" >                                     |
+      < RELACIONAL:   "==" | "<=" | ">=" | "!=" | "<" | ">" >    |
+      < IGUAL:        "=" >                                      |
+      < AND:          "&&" >                                     |
+      < OR:           "||" >                                     |
+      < NOT:          "!" >                                      |
+      < INTERROGACAO: "?" >                                      |
+      < DOIS_PONTOS:  ":" >                                      |
+      < INCREMENTO:   "++" | "--" >                              |
+      < IF:           "if" >                                     |
+      < THEN:         "then" >                                   |
+      < ELSE:         "else" >                                   |
+      < WHILE:        "while" >                                  |
+      < DO:           "do" >                                     |
+      < FOR:          "for" >                                    |
+      < SWITCH:       "switch" >                                 |
+      < CASE:         "case" >                                   |
+      < DEFAULT_KW:   "default" >                                |
+      < BREAK:        "break" >                                  |
+      < CONTINUE:     "continue" >                               |
+      < TRUE:         "true" >                                   |
+      < FALSE:        "false" >                                  |
+      < TIPO_INT:     "int" | "long" >                           |
+      < TIPO_FLOAT:   "float" >                                  |
+      < TIPO_DOUBLE:  "double" >                                 |
+      < TIPO_STRING:  "string" >                                 |
+      < TIPO_BOOL:    "bool" | "boolean" >                       |
+      < AP:           "(" >                                      |
+      < FP:           ")" >                                      |
+      < AC:           "{" >                                      |
+      < FC:           "}" >                                      |
+      < ADICAO:       "+" >                                      |
+      < SUBTRACAO:    "-" >                                      |
+      < MULTIPLICA:   "*" >                                      |
+      < DIVISAO:      "/" >                                      |
+      < MODULO:       "%" >                                      |
+      < PT_VIRG:      ";" >                                      |
+      < ZERO:         "O" >                                      |
+      < UM:           "I" >                                      |
+      < DOIS:         "II" >                                     |
+      < TRES:         "III" >                                    |
+      < QUATRO:       "IV" >                                     |
+      < CINCO:        "V" >                                      |
+      < SEIS:         "VI" >                                     |
+      < SETE:         "VII" >                                    |
+      < OITO:         "VIII" >                                   |
+      < NOVE:         "IX" >                                     |
+      < DEZ:          "X" >                                      |
+      < VINTE:        "XX" >                                     |
+      < TRINTA:       "XXX" >                                    |
+      < FLOAT_LIT:    (["0"-"9"])+ "." (["0"-"9"])+ ("f" | "F") | (["0"-"9"])+ ("f" | "F") > |
+      < DOUBLE_LIT:   (["0"-"9"])+ "." (["0"-"9"])+ ("d" | "D")? > |
+      < INTEIRO:      (["0"-"9"])+ >                             |
+      < STRING_LIT:   "\"" ( ~["\"", "\\", "\n", "\r"] | "\\" ["n", "t", "r", "\"", "\\"] )* "\"" > |
+      < IDENT:        (["a"-"z"])+ >
 }
 
 LinkedList<Comando> inicio() : {Comando com = null; LinkedList<Comando> listaComandos = new LinkedList<Comando>();}
@@ -116,6 +182,8 @@ Comando linhaComando() : {Comando com = null;}
       (
          com = exibe() <PT_VIRG>
          |
+         com = declaracao() <PT_VIRG>
+         |
          LOOKAHEAD(2)
          com = atribui() <PT_VIRG>
          |
@@ -123,9 +191,13 @@ Comando linhaComando() : {Comando com = null;}
          |
          com = interrupcao() <PT_VIRG>
          |
+         com = continuacao() <PT_VIRG>
+         |
          com = facaEnquanto() <PT_VIRG>
          |
          com = condicional() (<PT_VIRG>)?
+         |
+         com = escolha() (<PT_VIRG>)?
          |
          com = iterativo() (<PT_VIRG>)?
          |
@@ -147,35 +219,53 @@ LinkedList<Comando> bloco() : {
          {
             lista.add(com);
          }
-      )+
+      )*
       <FC>
       {
          return lista;
       }
 }
 
-Comando exibe() : {Comando com; Token t;}
+Comando exibe() : {Expressao e;}
 {
-      <EXIBE> t = <IDENT>
+      <EXIBE> e = expressao()
       {
-            verificaVariavel(t.image);
-            com = new Comando('E', t.image, "");
-            return com;
+            return new Comando('E', e, "");
       }
 }
 
-Comando atribui() : {Simbolo simb; Token t; LinkedList<Item> listaExp; Comando com;}
+Comando declaracao() : {char tipo = 'L'; Token t; Expressao e;}
 {
-      t = <IDENT>
+      (
+            <TIPO_INT>    { tipo = 'L'; }
+          | <TIPO_FLOAT>  { tipo = 'F'; }
+          | <TIPO_DOUBLE> { tipo = 'D'; }
+          | <TIPO_STRING> { tipo = 'S'; }
+          | <TIPO_BOOL>   { tipo = 'Z'; }
+      )
+      t = <IDENT> (<ATRIB> | <IGUAL>) e = expressao()
       {
-            if(!tabela.isExiste(t.image)) {
-                  simb = new Simbolo(t.image);
-                  tabela.inclui(simb);
+            verificaCompatibilidadeTipo(t.image, tipo, e.getTipoDados());
+            if (!tabela.isExiste(t.image)) {
+                  tabela.inclui(new Simbolo(t.image, tipo));
+            } else if (tabela.consultaTipo(t.image) != tipo) {
+                  throw new RuntimeException("Erro semântico: Variável '" + t.image + "' já declarada com outro tipo.");
             }
+            return new Comando('A', t.image, e);
       }
-      <ATRIB> listaExp = expressao()
+}
+
+Comando atribui() : {Simbolo simb; Token t; Expressao e; Comando com;}
+{
+      t = <IDENT> <ATRIB> e = expressao()
       {
-            com = new Comando('A', t.image, listaExp);
+            if (!tabela.isExiste(t.image)) {
+                  simb = new Simbolo(t.image, e.getTipoDados());
+                  tabela.inclui(simb);
+            } else {
+                  verificaCompatibilidadeTipo(t.image, tabela.consultaTipo(t.image), e.getTipoDados());
+            }
+            com = new Comando('A', t.image, e);
             return com;
       }
 }
@@ -185,6 +275,9 @@ Comando incremento() : {Token t, op;}
       t = <IDENT> op = <INCREMENTO>
       {
             verificaVariavel(t.image);
+            if (!Expressao.isNumerico(tabela.consultaTipo(t.image))) {
+                  throw new RuntimeException("Erro semântico: Operador '" + op.image + "' exige variável numérica.");
+            }
             return new Comando('P', t.image, op.image);
       }
 }
@@ -197,42 +290,104 @@ Comando interrupcao() : {}
       }
 }
 
-LinkedList<Item> condicao() : {
-      LinkedList<Item> lista = new LinkedList<Item>();
-      Item num_a = null, num_b = null;
-      Token t;
-}
+Comando continuacao() : {}
 {
-      num_a = termo() t = <RELACIONAL> num_b = termo()
+      <CONTINUE>
       {
-            lista.add(num_a);
-            lista.add(num_b);
-            lista.add(new Item('c', t.image));
-            return lista;
+            return new Comando('C', "", "");
+      }
+}
+
+Expressao condicao() : {Expressao e;}
+{
+      e = expressao()
+      {
+            if (e.getTipoDados() != 'Z') {
+                  throw new RuntimeException("Erro semântico: Condição deve ser uma expressão booleana.");
+            }
+            return e;
       }
 }
 
 Comando condicional() : {
-      LinkedList<Item> cond = null;
+      Expressao cond = null;
       LinkedList<Comando> blocoIf = null;
       LinkedList<Comando> blocoElse = null;
+      Comando elseIf = null;
 }
 {
       <IF> <AP> cond = condicao() <FP> (<THEN>)?
       blocoIf = bloco()
-      <ELSE>
-      blocoElse = bloco()
+      (
+            <ELSE>
+            (
+                  blocoElse = bloco()
+                |
+                  elseIf = condicional()
+                  {
+                        blocoElse = new LinkedList<Comando>();
+                        blocoElse.add(elseIf);
+                  }
+            )
+      )?
       {
             Object[] blocos = new Object[] { blocoIf, blocoElse };
             return new Comando('I', cond, blocos);
       }
 }
 
+Comando escolha() : {
+      Expressao alvo = null;
+      Expressao valCaso = null;
+      LinkedList<Object[]> casos = new LinkedList<Object[]>();
+      LinkedList<Comando> cmdsCaso = null;
+      LinkedList<Comando> cmdsDefault = null;
+}
+{
+      <SWITCH> <AP> alvo = expressao() <FP> <AC>
+      (
+            <CASE> valCaso = expressao() <DOIS_PONTOS>
+            cmdsCaso = listaComandosCase()
+            {
+                  if (alvo.getTipoDados() != valCaso.getTipoDados() &&
+                      !(Expressao.isNumerico(alvo.getTipoDados()) && Expressao.isNumerico(valCaso.getTipoDados()))) {
+                        throw new RuntimeException("Erro semântico: Tipo do 'case' incompatível com a expressão do 'switch'.");
+                  }
+                  casos.add(new Object[] { valCaso, cmdsCaso });
+            }
+      )*
+      (
+            <DEFAULT_KW> <DOIS_PONTOS>
+            cmdsDefault = listaComandosCase()
+      )?
+      <FC>
+      {
+            Object[] dados = new Object[] { casos, cmdsDefault };
+            return new Comando('S', alvo, dados);
+      }
+}
+
+LinkedList<Comando> listaComandosCase() : {
+      LinkedList<Comando> lista = new LinkedList<Comando>();
+      Comando com = null;
+}
+{
+      (
+            com = linhaComando()
+            {
+                  lista.add(com);
+            }
+      )*
+      {
+            return lista;
+      }
+}
+
 Comando iterativo() : {
-      LinkedList<Item> cond = null;
+      Expressao cond = null;
       LinkedList<Comando> corpo = null;
 }
-{     // while ( p < q ) do { if (p == X) then { break; }; p++; };
+{
       <WHILE> <AP> cond = condicao() <FP> (<DO>)?
       corpo = bloco()
       {
@@ -241,10 +396,10 @@ Comando iterativo() : {
 }
 
 Comando facaEnquanto() : {
-      LinkedList<Item> cond = null;
+      Expressao cond = null;
       LinkedList<Comando> corpo = null;
 }
-{     // do { p++; if (p == X) then { break; }; } while ( p < q );
+{
       <DO>
       corpo = bloco()
       <WHILE> <AP> cond = condicao() <FP>
@@ -255,18 +410,23 @@ Comando facaEnquanto() : {
 
 Comando para() : {
       Comando init = null;
-      LinkedList<Item> cond = null;
+      Expressao cond = null;
       Comando passo = null;
       LinkedList<Comando> corpo = null;
 }
-{     // for ( i := I; i < X; i++ ) { if (i == V) then { break; }; a++; };
+{
       <FOR> <AP>
-            init = atribui() <PT_VIRG>
+            (
+                  init = declaracao()
+                |
+                  init = atribui()
+            )
+            <PT_VIRG>
             cond = condicao() <PT_VIRG>
             (
                   LOOKAHEAD(2)
                   passo = atribui()
-                  |
+                |
                   passo = incremento()
             )
       <FP> (<DO>)?
@@ -277,69 +437,170 @@ Comando para() : {
       }
 }
 
-Item termo() : {Token t = null; Item item = null; int valorNumero;}
+Expressao expressao() : {Expressao e;}
 {
+      e = expTernaria()
+      {
+            return e;
+      }
+}
+
+Expressao expTernaria() : {Expressao c, t, f;}
+{
+      c = expOu()
+      (
+            <INTERROGACAO> t = expressao() <DOIS_PONTOS> f = expTernaria()
+            {
+                  c = Expressao.ternary(c, t, f);
+            }
+      )?
+      {
+            return c;
+      }
+}
+
+Expressao expOu() : {Expressao e, d;}
+{
+      e = expE()
+      (
+            <OR> d = expE()
+            {
+                  e = Expressao.binary("||", e, d);
+            }
+      )*
+      {
+            return e;
+      }
+}
+
+Expressao expE() : {Expressao e, d;}
+{
+      e = expRelacional()
+      (
+            <AND> d = expRelacional()
+            {
+                  e = Expressao.binary("&&", e, d);
+            }
+      )*
+      {
+            return e;
+      }
+}
+
+Expressao expRelacional() : {Expressao e, d; Token op;}
+{
+      e = expAditiva()
+      (
+            op = <RELACIONAL> d = expAditiva()
+            {
+                  e = Expressao.binary(op.image, e, d);
+            }
+      )?
+      {
+            return e;
+      }
+}
+
+Expressao expAditiva() : {Expressao e, d; Token op;}
+{
+      e = expMultiplicativa()
+      (
+            ( op = <ADICAO> | op = <SUBTRACAO> ) d = expMultiplicativa()
+            {
+                  e = Expressao.binary(op.image, e, d);
+            }
+      )*
+      {
+            return e;
+      }
+}
+
+Expressao expMultiplicativa() : {Expressao e, d; Token op;}
+{
+      e = expUnaria()
+      (
+            ( op = <MULTIPLICA> | op = <DIVISAO> | op = <MODULO> ) d = expUnaria()
+            {
+                  e = Expressao.binary(op.image, e, d);
+            }
+      )*
+      {
+            return e;
+      }
+}
+
+Expressao expUnaria() : {Expressao e;}
+{
+      <SUBTRACAO> e = expUnaria()
+      {
+            return Expressao.unary("NEG", e);
+      }
+   |
+      <ADICAO> e = expUnaria()
+      {
+            return Expressao.unary("POS", e);
+      }
+   |
+      <NOT> e = expUnaria()
+      {
+            return Expressao.unary("!", e);
+      }
+   |
+      e = fator()
+      {
+            return e;
+      }
+}
+
+Expressao fator() : {Token t; Expressao e; long valorNumero;}
+{
+      <AP> e = expressao() <FP>
+      {
+            return e;
+      }
+   |
+      t = <FLOAT_LIT>
+      {
+            return Expressao.litFloat(Float.parseFloat(t.image));
+      }
+   |
+      t = <DOUBLE_LIT>
+      {
+            return Expressao.litDouble(Double.parseDouble(t.image));
+      }
+   |
+      t = <STRING_LIT>
+      {
+            return Expressao.litString(unescapeString(t.image));
+      }
+   |
+      <TRUE>
+      {
+            return Expressao.litBool(true);
+      }
+   |
+      <FALSE>
+      {
+            return Expressao.litBool(false);
+      }
+   |
       t = <IDENT>
       {
             verificaVariavel(t.image);
-            item = new Item('v', t.image);
-            return item;
+            return Expressao.var(t.image, tabela.consultaTipo(t.image));
       }
    |
       valorNumero = numero()
       {
-            item = new Item('n', "" + valorNumero);
-            return item;
+            return Expressao.litLong(valorNumero);
       }
 }
 
-LinkedList<Item> expressao() : {LinkedList<Item> listaExp = new LinkedList<Item>(); Token op;}
-{
-      termoMult(listaExp)
-      (
-            ( op = <ADICAO> | op = <SUBTRACAO> ) termoMult(listaExp)
-            {
-                  listaExp.add(new Item('o', op.image));
-            }
-      )*
-      {
-            return listaExp;
-      }
-}
-
-void termoMult(LinkedList<Item> listaExp) : {Item item = null;}
-{
-      item = fator() { listaExp.add(item); }
-      (
-            <MULTIPLICA> item = fator()
-            {
-                  listaExp.add(item);
-                  listaExp.add(new Item('o', "*"));
-            }
-      )*
-}
-
-Item fator() : {Token t; Item item = null; int valorNumero;}
-{
-      t = <IDENT>
-      {
-            verificaVariavel(t.image);
-            item = new Item('v', t.image);
-            return item;
-      }
-   |
-      valorNumero = numero()
-      {
-            item = new Item('n', "" + valorNumero);
-            return item;
-      }
-}
-
-int numero() : {int valorUnidade = 0, valorDezena = 0; Token t;}
+long numero() : {int valorUnidade = 0, valorDezena = 0; Token t;}
 {
       t = <INTEIRO>
       {
-            return Integer.parseInt(t.image);
+            return Long.parseLong(t.image);
       }
    |
       (

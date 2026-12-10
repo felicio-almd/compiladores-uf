@@ -1,0 +1,49 @@
+op := 2;
+res := 0;
+switch (op) {
+  case 1:
+    res := 10;
+    break;
+  case 2:
+    res := 20;
+    break;
+  default:
+    res := 99;
+}
+exibe res;
+
+// Fallthrough
+x := 1;
+acc := 0;
+switch (x) {
+  case 1:
+    acc := acc + 1;
+  case 2:
+    acc := acc + 2;
+    break;
+  case 3:
+    acc := acc + 4;
+}
+exibe acc;
+
+// Switch com String e default
+cor := "verde";
+switch (cor) {
+  case "azul":
+    exibe "A";
+    break;
+  case "verde":
+    exibe "V";
+    break;
+  default:
+    exibe "D";
+}
+
+// Default
+switch (99) {
+  case 1:
+    exibe "um";
+    break;
+  default:
+    exibe "padrao";
+}

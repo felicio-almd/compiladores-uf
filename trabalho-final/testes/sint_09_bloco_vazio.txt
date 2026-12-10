@@ -1,2 +1,0 @@
-a := I;
-while (a < V) do {};

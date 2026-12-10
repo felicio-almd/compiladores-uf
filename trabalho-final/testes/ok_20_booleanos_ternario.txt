@@ -1,0 +1,23 @@
+a := 5;
+b := 10;
+bool ok := true;
+if (a == 5 && b > a) then {
+  a++;
+} else {
+  a--;
+};
+if (a == 99 || !ok) then {
+  b := 0;
+} else {
+  b := b + 1;
+};
+if (!(a < 0) && ok) {
+  exibe a;
+  exibe b;
+}
+m := (a > b) ? a : b;
+n := (a == 6) ? (b == 11 ? 100 : 50) : 0;
+s := (a < b && ok) ? "menor" : "maior";
+exibe m;
+exibe n;
+exibe s;
