@@ -251,7 +251,8 @@ public class GeradorCodigoDestino {
                         int referenciaDaVariavel = CompiladorExemploIntermediarioTotal.tabela.consultaReferencia(item.getvalor());
                         saida += "lload " + referenciaDaVariavel + "\r\n";
                   } else if(item.getTipo() == 'o') {
-                        saida += "ladd\r\n";
+                        String o = item.getvalor();
+                        saida += o.equals("-") ? "lsub\r\n" : o.equals("*") ? "lmul\r\n" : "ladd\r\n";
                   }
             }
             return saida;

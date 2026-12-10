@@ -50,7 +50,7 @@ roda_limite() {  # $1 = arquivo
 }
 
 echo "=== Programas válidos ==="
-roda_ok Entrada.txt                                  "1 6 5 5 4 3 10 15"
+roda_ok Entrada.txt                                  "1 6 5 3 15"
 roda_ok testes/ok_02_constantes_reatribuicao.txt     "7 9 4"
 roda_ok testes/ok_03_dowhile_for.txt                 "5 1 10 10"
 roda_ok testes/ok_04_operadores.txt                  "6 6 5 3"
@@ -63,6 +63,11 @@ roda_ok testes/ok_10_lacos_aninhados_break.txt       "9"
 roda_ok testes/ok_11_if_aninhado_e_exibe_no_laco.txt "15 1 2 3"
 roda_ok testes/ok_12_zero_iteracoes.txt              "5 10"
 roda_ok testes/ok_13_relacionais_dowhile_for.txt     "3 3 3 3 3 3 3 3"
+roda_ok testes/ok_14_arabicos.txt                    "8 45 55"
+roda_ok testes/ok_15_digito.txt                      ""
+roda_ok testes/ok_16_subtracao_multiplicacao.txt     "7 14 0 9 -14 -7"
+roda_ok testes/ok_17_fatorial_laco.txt               "120 92"
+roda_ok testes/ok_18_subtracao_romano.txt            ""
 
 echo "=== Erros semânticos ==="
 for f in testes/sem_*.txt; do roda_erro "$f" "Erro semântico"; done

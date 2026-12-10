@@ -1,13 +1,13 @@
 /*
 A linguagem fonte suporta os seguintes comandos:
-1. Comando de atribuição onde variáveis recebem expressões contendo valores representados por números romanos de 0 a 39;
+1. Comando de atribuição onde variáveis recebem expressões (+, -, *) contendo valores representados por números romanos de 0 a 39;
 2. Comando de exibição de variável (exibe);
 3. Comando de incremento/decremento (++, --);
 4. Comando condicional IF / IF-ELSE (inclusive dentro de laços);
 5. Comandos iterativos WHILE, DO-WHILE e FOR;
 6. Comando de interrupção de laço BREAK.
 Detalhes:
-i.   os números são sempre escritos em romanos e em letras maiúsculas.
+i.   os números podem ser arábicos (ex.: 25) ou romanos maiúsculos de 0 a 39 (ex.: XXV).
 ii.  as variáveis, que não precisam de ser declaradas, são formadas por letra(s) minúscula(s).
 iii. o caractere de finalização de comando é o ponto-e-vírgula (opcional após '}' de if, while e for).
 iv.  comentários não são aceitos.
@@ -79,6 +79,8 @@ TOKEN : {
       < AC:          "{" >                                       |
       < FC:          "}" >                                       |
       < ADICAO:      "+" >                                       |
+      < SUBTRACAO:   "-" >                                       |
+      < MULTIPLICA:  "*" >                                       |
       < PT_VIRG:     ";" >                                       |
       < ZERO:        "O" >                                       |
       < UM:          "I" >                                       |
@@ -93,6 +95,7 @@ TOKEN : {
       < DEZ:         "X" >                                       |
       < VINTE:       "XX" >                                      |
       < TRINTA:      "XXX" >                                     |
+      < INTEIRO:     (["0"-"9"])+ >                              |
       < IDENT:       (["a"-"z"])+ >
 }
 
@@ -290,22 +293,30 @@ Item termo() : {Token t = null; Item item = null; int valorNumero;}
       }
 }
 
-LinkedList<Item> expressao() : {LinkedList<Item> listaExp = new LinkedList<Item>(); Item item = null;}
+LinkedList<Item> expressao() : {LinkedList<Item> listaExp = new LinkedList<Item>(); Token op;}
 {
-      item = fator()
-      {
-            listaExp.add(item);
-      }
+      termoMult(listaExp)
       (
-            <ADICAO> item = fator()
+            ( op = <ADICAO> | op = <SUBTRACAO> ) termoMult(listaExp)
             {
-                  listaExp.add(item);
-                  listaExp.add(new Item('o', "+"));
+                  listaExp.add(new Item('o', op.image));
             }
       )*
       {
             return listaExp;
       }
+}
+
+void termoMult(LinkedList<Item> listaExp) : {Item item = null;}
+{
+      item = fator() { listaExp.add(item); }
+      (
+            <MULTIPLICA> item = fator()
+            {
+                  listaExp.add(item);
+                  listaExp.add(new Item('o', "*"));
+            }
+      )*
 }
 
 Item fator() : {Token t; Item item = null; int valorNumero;}
@@ -324,8 +335,13 @@ Item fator() : {Token t; Item item = null; int valorNumero;}
       }
 }
 
-int numero() : {int valorUnidade = 0, valorDezena = 0;}
+int numero() : {int valorUnidade = 0, valorDezena = 0; Token t;}
 {
+      t = <INTEIRO>
+      {
+            return Integer.parseInt(t.image);
+      }
+   |
       (
             valorDezena = dezena() ( valorUnidade = unidade() )?
          |
